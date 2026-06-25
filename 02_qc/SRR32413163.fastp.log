@@ -1,0 +1,58 @@
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+
+WARNING: different read numbers of the 57736 pack
+Read1 pack size: 857
+Read2 pack size: 1000
+Ignore the unmatched reads
+
+Read1 before filtering:
+total reads: 57750857
+total bases: 8630809749
+Q20 bases: 8475399471(98.1994%)
+Q30 bases: 8180914424(94.7873%)
+Q40 bases: 8180914424(94.7873%)
+
+Read2 before filtering:
+total reads: 57750857
+total bases: 8633218739
+Q20 bases: 8453921943(97.9232%)
+Q30 bases: 8174445352(94.686%)
+Q40 bases: 8174445352(94.686%)
+
+Read1 after filtering:
+total reads: 56934704
+total bases: 8508988684
+Q20 bases: 8379296971(98.4758%)
+Q30 bases: 8107686692(95.2838%)
+Q40 bases: 8107686692(95.2838%)
+
+Read2 after filtering:
+total reads: 56934704
+total bases: 8511263469
+Q20 bases: 8387111027(98.5413%)
+Q30 bases: 8143974124(95.6847%)
+Q40 bases: 8143974124(95.6847%)
+
+Filtering result:
+reads passed filter: 113869408
+reads failed due to low quality: 1605838
+reads failed due to too many N: 26400
+reads failed due to too short: 68
+reads failed due to adapter dimer: 0
+reads with adapter trimmed: 1146
+bases trimmed due to adapters: 62882
+
+Duplication rate: 22.7061%
+
+Insert size peak (evaluated by paired-end reads): 262
+
+JSON report: /home/umar/sheep_prolificacy_project/02_qc/SRR32413163.fastp.json
+HTML report: /home/umar/sheep_prolificacy_project/02_qc/SRR32413163.fastp.html
+
+fastp -i /home/umar/sheep_prolificacy_project/01_raw_data/DS5_PRJNA1226111/fastq/SRR32413163_1.fastq.gz -I /home/umar/sheep_prolificacy_project/01_raw_data/DS5_PRJNA1226111/fastq/SRR32413163_2.fastq.gz -o /home/umar/sheep_prolificacy_project/03_trimmed/SRR32413163_1.trimmed.fastq.gz -O /home/umar/sheep_prolificacy_project/03_trimmed/SRR32413163_2.trimmed.fastq.gz -j /home/umar/sheep_prolificacy_project/02_qc/SRR32413163.fastp.json -h /home/umar/sheep_prolificacy_project/02_qc/SRR32413163.fastp.html --thread 8 --detect_adapter_for_pe --qualified_quality_phred 20 --length_required 36 
+fastp v1.3.3, time used: 140 seconds

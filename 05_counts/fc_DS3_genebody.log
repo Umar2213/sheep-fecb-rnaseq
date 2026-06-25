@@ -1,0 +1,140 @@
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 12 BAM files                                     ||
+||                                                                            ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                                                                            ||
+||             Output file : counts_DS3_genebody.txt                          ||
+||                 Summary : counts_DS3_genebody.txt.summary                  ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : GCF_016772045.2_ARS-UI_Ramb_v3.0_genomic.gtf ... ||
+||      Dir for temp files : /home/umar/sheep_prolificacy_project/05_counts   ||
+||                                                                            ||
+||                 Threads : 16                                               ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : not counted                                      ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file GCF_016772045.2_ARS-UI_Ramb_v3.0_genomic.gtf ...      ||
+||    Features : 35117                                                        ||
+||    Meta-features : 35117                                                   ||
+||    Chromosomes/contigs : 63                                                ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 54931980                                             ||
+||    Successfully assigned alignments : 36096918 (65.7%)                     ||
+||    Running time : 0.58 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 54662884                                             ||
+||    Successfully assigned alignments : 31163223 (57.0%)                     ||
+||    Running time : 0.71 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 48463161                                             ||
+||    Successfully assigned alignments : 31392245 (64.8%)                     ||
+||    Running time : 0.36 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 50887431                                             ||
+||    Successfully assigned alignments : 28701057 (56.4%)                     ||
+||    Running time : 0.63 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 57647485                                             ||
+||    Successfully assigned alignments : 31531282 (54.7%)                     ||
+||    Running time : 0.69 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 56930999                                             ||
+||    Successfully assigned alignments : 31648665 (55.6%)                     ||
+||    Running time : 0.68 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 67097555                                             ||
+||    Successfully assigned alignments : 31935949 (47.6%)                     ||
+||    Running time : 1.33 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 53789655                                             ||
+||    Successfully assigned alignments : 34002638 (63.2%)                     ||
+||    Running time : 0.55 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 60653657                                             ||
+||    Successfully assigned alignments : 35422574 (58.4%)                     ||
+||    Running time : 0.77 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 66649456                                             ||
+||    Successfully assigned alignments : 38648362 (58.0%)                     ||
+||    Running time : 0.96 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 57764829                                             ||
+||    Successfully assigned alignments : 31275888 (54.1%)                     ||
+||    Running time : 0.89 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 55523774                                             ||
+||    Successfully assigned alignments : 33378609 (60.1%)                     ||
+||    Running time : 0.76 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "/home/umar/sheep_prolif  ||
+|| icacy_project/05_counts/counts_DS3_genebody.txt.summary"                   ||
+||                                                                            ||
+\\============================================================================//
+

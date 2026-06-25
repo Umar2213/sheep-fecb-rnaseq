@@ -1,0 +1,84 @@
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 5 BAM files                                      ||
+||                                                                            ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                                                                            ||
+||             Output file : counts_all.txt                                   ||
+||                 Summary : counts_all.txt.summary                           ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : GCF_016772045.2_ARS-UI_Ramb_v3.0_genomic.gtf ... ||
+||      Dir for temp files : /home/umar/sheep_prolificacy_project/05_counts   ||
+||                                                                            ||
+||                 Threads : 16                                               ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : not counted                                      ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file GCF_016772045.2_ARS-UI_Ramb_v3.0_genomic.gtf ...      ||
+||    Features : 1164987                                                      ||
+||    Meta-features : 31304                                                   ||
+||    Chromosomes/contigs : 63                                                ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 64423010                                             ||
+||    Successfully assigned alignments : 31955106 (49.6%)                     ||
+||    Running time : 0.49 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 62744584                                             ||
+||    Successfully assigned alignments : 33986436 (54.2%)                     ||
+||    Running time : 0.49 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 26635713                                             ||
+||    Successfully assigned alignments : 11230199 (42.2%)                     ||
+||    Running time : 0.20 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 28259843                                             ||
+||    Successfully assigned alignments : 12020309 (42.5%)                     ||
+||    Running time : 0.22 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 64765511                                             ||
+||    Successfully assigned alignments : 34873890 (53.8%)                     ||
+||    Running time : 1.18 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "/home/umar/sheep_prolif  ||
+|| icacy_project/05_counts/counts_all.txt.summary"                            ||
+||                                                                            ||
+\\============================================================================//
+

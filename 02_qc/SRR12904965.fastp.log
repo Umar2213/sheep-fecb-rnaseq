@@ -1,0 +1,54 @@
+Detecting adapter sequence for read1...
+>Nextera_LMP_Read1_External_Adapter | >Illumina Multiplexing Index Sequencing Primer
+GATCGGAAGAGCACACGTCTGAACTCCAGTCAC
+
+Detecting adapter sequence for read2...
+>Nextera_LMP_Read2_External_Adapter
+GATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 53561393
+total bases: 8034208950
+Q20 bases: 7854890407(97.7681%)
+Q30 bases: 7541664225(93.8694%)
+Q40 bases: 6192415821(77.0756%)
+
+Read2 before filtering:
+total reads: 53561393
+total bases: 8034208950
+Q20 bases: 7641394867(95.1107%)
+Q30 bases: 7109188077(88.4865%)
+Q40 bases: 5390145118(67.0899%)
+
+Read1 after filtering:
+total reads: 52562611
+total bases: 7860756767
+Q20 bases: 7706696653(98.0401%)
+Q30 bases: 7419504400(94.3866%)
+Q40 bases: 6119640501(77.8505%)
+
+Read2 after filtering:
+total reads: 52562611
+total bases: 7860670035
+Q20 bases: 7543576606(95.9661%)
+Q30 bases: 7050726584(89.6963%)
+Q40 bases: 5364698869(68.2473%)
+
+Filtering result:
+reads passed filter: 105125222
+reads failed due to low quality: 1871000
+reads failed due to too many N: 37056
+reads failed due to too short: 17248
+reads failed due to adapter dimer: 72260
+reads with adapter trimmed: 1931791
+bases trimmed due to adapters: 59792169
+
+Duplication rate: 16.1482%
+
+Insert size peak (evaluated by paired-end reads): 269
+
+JSON report: /home/umar/sheep_prolificacy_project/02_qc/SRR12904965.fastp.json
+HTML report: /home/umar/sheep_prolificacy_project/02_qc/SRR12904965.fastp.html
+
+fastp -i /home/umar/sheep_prolificacy_project/01_raw_data/DS2_PRJNA672275/fastq/SRR12904965_1.fastq.gz -I /home/umar/sheep_prolificacy_project/01_raw_data/DS2_PRJNA672275/fastq/SRR12904965_2.fastq.gz -o /home/umar/sheep_prolificacy_project/03_trimmed/SRR12904965_1.trimmed.fastq.gz -O /home/umar/sheep_prolificacy_project/03_trimmed/SRR12904965_2.trimmed.fastq.gz -j /home/umar/sheep_prolificacy_project/02_qc/SRR12904965.fastp.json -h /home/umar/sheep_prolificacy_project/02_qc/SRR12904965.fastp.html --thread 8 --detect_adapter_for_pe --qualified_quality_phred 20 --length_required 36 
+fastp v1.3.3, time used: 202 seconds

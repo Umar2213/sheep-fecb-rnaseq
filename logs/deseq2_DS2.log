@@ -1,0 +1,91 @@
+Full matrix: 31304 genes x 45 samples
+
+DS2 design table:
+    
+     Follicular Luteal
+  WW          3      3
+  BB          3      3
+converting counts to integer mode
+
+Genes after filter (>=10 in >=3 samples): 19595 
+estimating size factors
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+using ntop=500 top features by variance
+Warning messages:
+1: In grid.Call(C_textBounds, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — PCA (VST)' in 'mbcsToSbcs': dot substituted for <e2>
+2: In grid.Call(C_textBounds, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — PCA (VST)' in 'mbcsToSbcs': dot substituted for <80>
+3: In grid.Call(C_textBounds, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — PCA (VST)' in 'mbcsToSbcs': dot substituted for <94>
+4: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — PCA (VST)' in 'mbcsToSbcs': dot substituted for <e2>
+5: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — PCA (VST)' in 'mbcsToSbcs': dot substituted for <80>
+6: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — PCA (VST)' in 'mbcsToSbcs': dot substituted for <94>
+7: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — PCA (VST)' in 'mbcsToSbcs': dot substituted for <e2>
+8: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — PCA (VST)' in 'mbcsToSbcs': dot substituted for <80>
+9: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — PCA (VST)' in 'mbcsToSbcs': dot substituted for <94>
+There were 18 warnings (use warnings() to see them)
+null device 
+          1 
+null device 
+          1 
+using 'apeglm' for LFC shrinkage. If used in published research, please cite:
+    Zhu, A., Ibrahim, J.G., Love, M.I. (2018) Heavy-tailed prior distributions for
+    sequence count data: removing the noise and preserving large differences.
+    Bioinformatics. https://doi.org/10.1093/bioinformatics/bty895
+
+==== RESULT ====
+DEGs padj<0.05 & |LFC|>1: 6  | up in BB: 0  down in BB: 6 
+Warning messages:
+1: Removed 26 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+2: In grid.Call(C_textBounds, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — BB vs WW' in 'mbcsToSbcs': dot substituted for <e2>
+3: In grid.Call(C_textBounds, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — BB vs WW' in 'mbcsToSbcs': dot substituted for <80>
+4: In grid.Call(C_textBounds, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — BB vs WW' in 'mbcsToSbcs': dot substituted for <94>
+5: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — BB vs WW' in 'mbcsToSbcs': dot substituted for <e2>
+6: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — BB vs WW' in 'mbcsToSbcs': dot substituted for <80>
+7: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — BB vs WW' in 'mbcsToSbcs': dot substituted for <94>
+8: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — BB vs WW' in 'mbcsToSbcs': dot substituted for <e2>
+9: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — BB vs WW' in 'mbcsToSbcs': dot substituted for <80>
+10: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'DS2 Hypothalamus — BB vs WW' in 'mbcsToSbcs': dot substituted for <94>
+null device 
+          1 
+
+--- BMP/TGF-beta & HPG-axis genes ---
+       baseMean log2FoldChange  padj
+BMPR1B 3947.091          0.138 0.297
+     baseMean log2FoldChange  padj
+GDF9   82.994          0.007 0.943
+      baseMean log2FoldChange padj
+INHBA  170.273         -0.001 0.99
+      baseMean log2FoldChange  padj
+INHBB  164.276         -0.024 0.702
+      baseMean log2FoldChange  padj
+LHCGR   50.727          0.014 0.802
+      baseMean log2FoldChange  padj
+SMAD1 1304.389         -0.029 0.737
+      baseMean log2FoldChange  padj
+SMAD5 5079.006          0.199 0.131
+    baseMean log2FoldChange  padj
+FST   52.126          0.003 0.963
+
+DONE. Tables + figures in /home/umar/sheep_prolificacy_project/06_DESeq2 

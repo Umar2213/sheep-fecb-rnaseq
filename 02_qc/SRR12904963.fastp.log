@@ -1,0 +1,54 @@
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Nextera_LMP_Read2_External_Adapter
+GATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 63272223
+total bases: 9490833450
+Q20 bases: 9277330509(97.7504%)
+Q30 bases: 8901385645(93.7893%)
+Q40 bases: 7270615860(76.6067%)
+
+Read2 before filtering:
+total reads: 63272223
+total bases: 9490833450
+Q20 bases: 9042333452(95.2744%)
+Q30 bases: 8423096696(88.7498%)
+Q40 bases: 6380775978(67.2309%)
+
+Read1 after filtering:
+total reads: 62146826
+total bases: 9265276023
+Q20 bases: 9082668208(98.0291%)
+Q30 bases: 8738222165(94.3115%)
+Q40 bases: 7168647740(77.3711%)
+
+Read2 after filtering:
+total reads: 62146826
+total bases: 9265395277
+Q20 bases: 8902501698(96.0833%)
+Q30 bases: 8329244878(89.8963%)
+Q40 bases: 6331506203(68.335%)
+
+Filtering result:
+reads passed filter: 124293652
+reads failed due to low quality: 2025804
+reads failed due to too many N: 60378
+reads failed due to too short: 26582
+reads failed due to adapter dimer: 138030
+reads with adapter trimmed: 4643204
+bases trimmed due to adapters: 128643863
+
+Duplication rate: 14.5442%
+
+Insert size peak (evaluated by paired-end reads): 155
+
+JSON report: /home/umar/sheep_prolificacy_project/02_qc/SRR12904963.fastp.json
+HTML report: /home/umar/sheep_prolificacy_project/02_qc/SRR12904963.fastp.html
+
+fastp -i /home/umar/sheep_prolificacy_project/01_raw_data/DS2_PRJNA672275/fastq/SRR12904963_1.fastq.gz -I /home/umar/sheep_prolificacy_project/01_raw_data/DS2_PRJNA672275/fastq/SRR12904963_2.fastq.gz -o /home/umar/sheep_prolificacy_project/03_trimmed/SRR12904963_1.trimmed.fastq.gz -O /home/umar/sheep_prolificacy_project/03_trimmed/SRR12904963_2.trimmed.fastq.gz -j /home/umar/sheep_prolificacy_project/02_qc/SRR12904963.fastp.json -h /home/umar/sheep_prolificacy_project/02_qc/SRR12904963.fastp.html --thread 8 --detect_adapter_for_pe --qualified_quality_phred 20 --length_required 36 
+fastp v1.3.3, time used: 226 seconds

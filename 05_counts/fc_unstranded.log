@@ -1,0 +1,107 @@
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 9 BAM files                                      ||
+||                                                                            ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                           Aligned.sortedByCoord.out.bam                    ||
+||                                                                            ||
+||             Output file : counts_unstranded.txt                            ||
+||                 Summary : counts_unstranded.txt.summary                    ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : GCF_016772045.2_ARS-UI_Ramb_v3.0_genomic.gtf ... ||
+||      Dir for temp files : /home/umar/sheep_prolificacy_project/05_counts   ||
+||                                                                            ||
+||                 Threads : 16                                               ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : not counted                                      ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file GCF_016772045.2_ARS-UI_Ramb_v3.0_genomic.gtf ...      ||
+||    Features : 1164987                                                      ||
+||    Meta-features : 31304                                                   ||
+||    Chromosomes/contigs : 63                                                ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 26635713                                             ||
+||    Successfully assigned alignments : 21117689 (79.3%)                     ||
+||    Running time : 0.20 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 28259843                                             ||
+||    Successfully assigned alignments : 22609362 (80.0%)                     ||
+||    Running time : 0.22 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 26695127                                             ||
+||    Successfully assigned alignments : 21512839 (80.6%)                     ||
+||    Running time : 0.19 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 28121150                                             ||
+||    Successfully assigned alignments : 22170366 (78.8%)                     ||
+||    Running time : 0.10 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 25426780                                             ||
+||    Successfully assigned alignments : 20247735 (79.6%)                     ||
+||    Running time : 0.18 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 21979187                                             ||
+||    Successfully assigned alignments : 17316222 (78.8%)                     ||
+||    Running time : 0.15 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 24876999                                             ||
+||    Successfully assigned alignments : 20226096 (81.3%)                     ||
+||    Running time : 0.17 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 23970343                                             ||
+||    Successfully assigned alignments : 19055383 (79.5%)                     ||
+||    Running time : 0.17 minutes                                             ||
+||                                                                            ||
+|| Process BAM file Aligned.sortedByCoord.out.bam...                          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 22394923                                             ||
+||    Successfully assigned alignments : 17630956 (78.7%)                     ||
+||    Running time : 0.14 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "/home/umar/sheep_prolif  ||
+|| icacy_project/05_counts/counts_unstranded.txt.summary"                     ||
+||                                                                            ||
+\\============================================================================//
+

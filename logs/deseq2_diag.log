@@ -1,0 +1,125 @@
+Loading required package: S4Vectors
+Loading required package: stats4
+Loading required package: BiocGenerics
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, setdiff, sort,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+
+Attaching package: ‘S4Vectors’
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+Loading required package: IRanges
+Loading required package: GenomicRanges
+Loading required package: GenomeInfoDb
+Loading required package: SummarizedExperiment
+Loading required package: MatrixGenerics
+Loading required package: matrixStats
+
+Attaching package: ‘MatrixGenerics’
+
+The following objects are masked from ‘package:matrixStats’:
+
+    colAlls, colAnyNAs, colAnys, colAvgsPerRowSet, colCollapse,
+    colCounts, colCummaxs, colCummins, colCumprods, colCumsums,
+    colDiffs, colIQRDiffs, colIQRs, colLogSumExps, colMadDiffs,
+    colMads, colMaxs, colMeans2, colMedians, colMins, colOrderStats,
+    colProds, colQuantiles, colRanges, colRanks, colSdDiffs, colSds,
+    colSums2, colTabulates, colVarDiffs, colVars, colWeightedMads,
+    colWeightedMeans, colWeightedMedians, colWeightedSds,
+    colWeightedVars, rowAlls, rowAnyNAs, rowAnys, rowAvgsPerColSet,
+    rowCollapse, rowCounts, rowCummaxs, rowCummins, rowCumprods,
+    rowCumsums, rowDiffs, rowIQRDiffs, rowIQRs, rowLogSumExps,
+    rowMadDiffs, rowMads, rowMaxs, rowMeans2, rowMedians, rowMins,
+    rowOrderStats, rowProds, rowQuantiles, rowRanges, rowRanks,
+    rowSdDiffs, rowSds, rowSums2, rowTabulates, rowVarDiffs, rowVars,
+    rowWeightedMads, rowWeightedMeans, rowWeightedMedians,
+    rowWeightedSds, rowWeightedVars
+
+Loading required package: Biobase
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+
+Attaching package: ‘Biobase’
+
+The following object is masked from ‘package:MatrixGenerics’:
+
+    rowMedians
+
+The following objects are masked from ‘package:matrixStats’:
+
+    anyMissing, rowMedians
+
+estimating size factors
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+=== p-value distribution ===
+Total tested: 19569 
+p < 0.001: 155 
+p < 0.01:  712 
+p < 0.05:  2216 
+p < 0.10:  3627 
+
+=== Top 20 by raw p-value ===
+                  gene_id    baseMean log2FoldChange       pvalue        padj
+RIDA                 RIDA  2153.10656      0.6034304 3.556109e-07 0.003486067
+FBLN1               FBLN1   630.52898     -0.7977657 3.945300e-07 0.003486067
+FOXL2               FOXL2    30.17089     -2.9555560 1.100796e-06 0.006484421
+ATP6V0E1         ATP6V0E1   923.01436     -0.4102297 2.530529e-06 0.011179876
+DCAF13             DCAF13   918.64478      0.3974668 5.874817e-06 0.013216712
+COL18A1           COL18A1   925.09626     -0.6257000 6.084894e-06 0.013216712
+LOC101107641 LOC101107641   720.66252     -0.8859237 6.092112e-06 0.013216712
+FOS                   FOS   685.45672     -1.2065049 6.660855e-06 0.013216712
+TTLL7               TTLL7 16551.82467      0.2633315 6.731010e-06 0.013216712
+GATA2               GATA2   156.01998     -1.3737442 1.041960e-05 0.016925296
+RNF130             RNF130  5363.98210      0.2305988 1.053521e-05 0.016925296
+NFATC4             NFATC4   152.63709     -0.5955947 1.194266e-05 0.017587561
+PCOLCE             PCOLCE   242.32138     -0.7316447 1.332516e-05 0.018114024
+PXDN                 PXDN   438.61438     -0.4778442 1.685728e-05 0.021133436
+TRIM59             TRIM59  1430.75773      0.5785545 1.910789e-05 0.021133436
+CDC42BPG         CDC42BPG   125.43797     -0.7530066 1.954601e-05 0.021133436
+GNPAT               GNPAT  1994.71999      0.2556833 2.196994e-05 0.021133436
+DCN                   DCN   701.60042     -1.1032453 2.219511e-05 0.021133436
+ELOC                 ELOC  2165.74769      0.3753423 2.341052e-05 0.021133436
+TFPI2               TFPI2   681.13472      0.6482113 2.391742e-05 0.021133436
+
+=== Size factors ===
+SRR12904966 SRR12904965 SRR12904963 SRR12904974 SRR12904970 SRR12904973 
+      0.806       0.882       1.072       0.792       1.138       1.095 
+SRR12904971 SRR12904964 SRR12904972 SRR12904969 SRR12904968 SRR12904967 
+      1.004       0.925       1.126       1.070       1.022       1.240 
+
+=== Read depth per sample ===
+SRR12904974 SRR12904966 SRR12904964 SRR12904965 SRR12904968 SRR12904971 
+   26590995    27644153    30502141    30599213    31941819    32787984 
+SRR12904969 SRR12904963 SRR12904973 SRR12904972 SRR12904970 SRR12904967 
+   33973020    35995058    37113280    38183113    38618746    42664753 
+
+=== Median dispersion ===
+0.0257 

@@ -1,0 +1,248 @@
+nohup: ignoring input
+2026年 05月 24日 星期日 16:16:26 CST Trying SRR12904966...
+2026-05-24T08:30:31 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:1 SEQUENCE.#6602349 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T08:30:33 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:0 SEQUENCE.#72981 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T08:30:33 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:5 SEQUENCE.#32739652 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T08:30:34 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:2 SEQUENCE.#13141291 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T08:30:34 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:6 SEQUENCE.#39275540 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T08:30:35 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:7 SEQUENCE.#45779885 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T08:30:35 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:4 SEQUENCE.#26207736 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T08:30:35 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 4, row 26207736 ) -> READ.len(300) != QUALITY.len(0)
+spots read      : 583,192
+reads read      : 1,166,384
+
+=============================================================
+An error occurred during processing.
+A report was generated into the file '/home/umar/ncbi_error_report.txt'.
+If the problem persists, you may consider sending the file
+to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
+=============================================================
+
+fasterq-dump quit with error code 3
+Attempt 1 failed, retrying in 60s...
+2026-05-24T08:33:44 fasterq-dump.3.4.1 err: insp_get_file_size( 'https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR12904966/SRR12904966', remotely = YES ) -> RC(rcNS,rcFile,rcCreating,rcTimeout,rcExhausted)
+Terminated
+Attempt 2 failed, retrying in 60s...
+2026-05-24T11:14:01 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:2 SEQUENCE.#16410961 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T11:14:01 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 2, row 16410961 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-24T11:14:02 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:3 SEQUENCE.#22990074 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T11:14:02 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:6 SEQUENCE.#42562677 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T11:14:02 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 6, row 42562677 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-24T11:14:03 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:0 SEQUENCE.#3595710 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T11:14:03 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 0, row 3595710 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-24T11:14:03 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:1 SEQUENCE.#9934555 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T11:14:04 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:4 SEQUENCE.#29611995 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T11:14:05 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:5 SEQUENCE.#36274607 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+spots read      : 27,430,939
+reads read      : 54,861,878
+
+=============================================================
+An error occurred during processing.
+A report was generated into the file '/home/umar/ncbi_error_report.txt'.
+If the problem persists, you may consider sending the file
+to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
+=============================================================
+
+2026-05-24T11:37:03 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:5 SEQUENCE.#34499908 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T11:37:05 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:2 SEQUENCE.#14895857 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T11:37:05 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 2, row 14895857 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-24T11:37:05 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:6 SEQUENCE.#41180864 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T11:37:05 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 6, row 41180864 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-24T11:37:06 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:3 SEQUENCE.#21470612 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T11:37:06 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:7 SEQUENCE.#47450100 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T11:37:07 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:0 SEQUENCE.#1970493 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T11:37:12 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:4 SEQUENCE.#28016068 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T11:37:12 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 4, row 28016068 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-24T11:38:29 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:1 SEQUENCE.#8489379 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T11:38:29 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 1, row 8489379 ) -> READ.len(300) != QUALITY.len(0)
+spots read      : 15,060,781
+reads read      : 30,121,562
+
+=============================================================
+An error occurred during processing.
+A report was generated into the file '/home/umar/ncbi_error_report.txt'.
+If the problem persists, you may consider sending the file
+to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
+=============================================================
+
+fasterq-dump quit with error code 3
+Attempt 3 failed, retrying in 60s...
+2026年 05月 24日 星期日 19:39:40 CST Trying SRR12904965...
+2026-05-24T12:10:20 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:6 SEQUENCE.#40648883 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T12:10:20 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 6, row 40648883 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-24T12:10:22 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:4 SEQUENCE.#27234585 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T12:10:22 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 4, row 27234585 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-24T12:10:23 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:7 SEQUENCE.#47355571 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T12:10:23 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:2 SEQUENCE.#13876253 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T12:10:24 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:0 SEQUENCE.#560833 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T12:10:24 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:1 SEQUENCE.#7177779 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T12:10:24 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:3 SEQUENCE.#20589074 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T12:10:24 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 3, row 20589074 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-24T12:10:30 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:5 SEQUENCE.#34028681 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+spots read      : 4,006,751
+reads read      : 8,013,502
+
+=============================================================
+An error occurred during processing.
+A report was generated into the file '/home/umar/ncbi_error_report.txt'.
+If the problem persists, you may consider sending the file
+to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
+=============================================================
+
+fasterq-dump quit with error code 3
+Attempt 1 failed, retrying in 60s...
+2026-05-24T12:46:18 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:3 SEQUENCE.#20799276 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T12:46:19 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:2 SEQUENCE.#14100434 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T12:46:21 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:0 SEQUENCE.#532861 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T12:46:22 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:4 SEQUENCE.#27483678 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T12:46:22 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:1 SEQUENCE.#7359580 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T12:46:33 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:5 SEQUENCE.#34241937 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T12:47:43 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:6 SEQUENCE.#40929876 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+spots read      : 5,641,158
+reads read      : 11,282,316
+
+=============================================================
+An error occurred during processing.
+A report was generated into the file '/home/umar/ncbi_error_report.txt'.
+If the problem persists, you may consider sending the file
+to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
+=============================================================
+
+fasterq-dump quit with error code 3
+Attempt 2 failed, retrying in 60s...
+2026-05-24T13:13:30 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:0 SEQUENCE.#351885 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T13:13:30 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 0, row 351885 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-24T13:13:41 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:2 SEQUENCE.#13767877 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T13:13:41 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:3 SEQUENCE.#20455785 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T13:13:41 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:4 SEQUENCE.#27214046 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T13:13:42 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:5 SEQUENCE.#33877914 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T13:13:42 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:1 SEQUENCE.#7054982 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T13:13:42 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:6 SEQUENCE.#40578961 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T13:13:42 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 6, row 40578961 ) -> READ.len(300) != QUALITY.len(0)
+spots read      : 3,116,511
+reads read      : 6,233,022
+
+=============================================================
+An error occurred during processing.
+A report was generated into the file '/home/umar/ncbi_error_report.txt'.
+If the problem persists, you may consider sending the file
+to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
+=============================================================
+
+fasterq-dump quit with error code 3
+Attempt 3 failed, retrying in 60s...
+2026年 05月 24日 星期日 21:18:38 CST Trying SRR12904963...
+2026-05-24T14:50:14 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:6 SEQUENCE.#49809872 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T14:50:14 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 6, row 49809872 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-24T14:50:27 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:4 SEQUENCE.#33912989 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T14:50:34 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:1 SEQUENCE.#10320722 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T14:50:34 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 1, row 10320722 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-24T14:50:35 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:2 SEQUENCE.#18113471 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T14:50:35 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 2, row 18113471 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-24T14:50:37 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:3 SEQUENCE.#25994485 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T14:50:38 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:5 SEQUENCE.#41827126 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T14:50:41 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:7 SEQUENCE.#57689050 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+spots read      : 18,243,915
+reads read      : 36,487,830
+
+=============================================================
+An error occurred during processing.
+A report was generated into the file '/home/umar/ncbi_error_report.txt'.
+If the problem persists, you may consider sending the file
+to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
+=============================================================
+
+fasterq-dump quit with error code 3
+Attempt 1 failed, retrying in 60s...
+2026-05-24T15:24:46 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:1 SEQUENCE.#8275978 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T15:24:48 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:2 SEQUENCE.#16219924 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T15:24:48 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:6 SEQUENCE.#47854701 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T15:24:48 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 6, row 47854701 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-24T15:24:49 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:3 SEQUENCE.#24124117 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T15:24:49 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 3, row 24124117 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-24T15:24:49 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:4 SEQUENCE.#32095061 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T15:24:49 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 4, row 32095061 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-24T15:24:50 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:5 SEQUENCE.#39929659 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T15:24:50 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:7 SEQUENCE.#55726469 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T15:24:50 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 7, row 55726469 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-24T15:26:43 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:0 SEQUENCE.#367081 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+spots read      : 3,140,198
+reads read      : 6,280,396
+
+=============================================================
+An error occurred during processing.
+A report was generated into the file '/home/umar/ncbi_error_report.txt'.
+If the problem persists, you may consider sending the file
+to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
+=============================================================
+
+fasterq-dump quit with error code 3
+Attempt 2 failed, retrying in 60s...
+2026-05-24T18:24:08 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:6 SEQUENCE.#52739100 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T18:24:52 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:3 SEQUENCE.#28880875 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-24T18:24:52 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 3, row 28880875 ) -> READ.len(300) != QUALITY.len(0)
+spots read      : 41,294,484
+reads read      : 82,588,968
+
+=============================================================
+An error occurred during processing.
+A report was generated into the file '/home/umar/ncbi_error_report.txt'.
+If the problem persists, you may consider sending the file
+to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
+=============================================================
+
+fasterq-dump quit with error code 3
+Attempt 3 failed, retrying in 60s...
+2026年 05月 25日 星期一 02:27:54 CST Trying SRR12904974...
+2026-05-24T18:28:56 fasterq-dump.3.4.1 err: insp_get_file_size( 'https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR12904974/SRR12904974', remotely = YES ) -> RC(rcNS,rcFile,rcCreating,rcTimeout,rcExhausted)
+spots read      : 51,992,265
+reads read      : 103,984,530
+reads written   : 103,984,530
+2026年 05月 25日 星期一 05:48:28 CST DONE: SRR12904974
+2026年 05月 25日 星期一 05:48:28 CST Trying SRR12904973...
+spots read      : 58,904,341
+reads read      : 117,808,682
+reads written   : 117,808,682
+gzip: /home/umar/sheep_prolificacy_project/01_raw_data/DS2_PRJNA672275/fastq/SRR12904973_1.fastq.gz already exists;	not overwritten
+gzip: /home/umar/sheep_prolificacy_project/01_raw_data/DS2_PRJNA672275/fastq/SRR12904973_2.fastq.gz already exists;	not overwritten
+Attempt 1 failed, retrying in 60s...
+2026-05-25T01:33:44 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:2 SEQUENCE.#15535037 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-25T01:33:44 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:0 SEQUENCE.#906727 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-25T01:33:51 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:1 SEQUENCE.#8430860 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+spots read      : 7,572,535
+reads read      : 15,145,070
+
+=============================================================
+An error occurred during processing.
+A report was generated into the file '/home/umar/ncbi_error_report.txt'.
+If the problem persists, you may consider sending the file
+to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
+=============================================================
+
+fasterq-dump quit with error code 3
+Attempt 2 failed, retrying in 60s...
+2026-05-25T02:45:10 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:1 SEQUENCE.#10430531 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-25T02:45:10 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:2 SEQUENCE.#17684400 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-25T02:45:10 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 2, row 17684400 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-25T02:45:10 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:7 SEQUENCE.#54425718 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-25T02:45:10 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 7, row 54425718 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-25T02:45:11 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:3 SEQUENCE.#24911458 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-25T02:45:11 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:0 SEQUENCE.#3023483 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-25T02:45:11 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 0, row 3023483 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-25T02:45:11 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_uint8_array( thread:6 SEQUENCE.#47113854 ).VCursorCellDataDirect( col:3 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-25T02:45:11 fasterq-dump.3.4.1 err: fq_seq_ua_iter.c fq_seq_ua_iter_check_data( thread 6, row 47113854 ) -> READ.len(300) != QUALITY.len(0)
+2026-05-25T02:45:12 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:4 SEQUENCE.#32413974 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+2026-05-25T02:45:12 fasterq-dump.3.4.1 err: cmn_iter.c cmn_iter_read_String( thread:5 SEQUENCE.#39769783 ).VCursorCellDataDirect( col:2 ) -> RC(rcPS,rcCondition,rcWaiting,rcTimeout,rcExhausted) 
+spots read      : 23,607,989
+reads read      : 47,215,978
+
+=============================================================
+An error occurred during processing.
+A report was generated into the file '/home/umar/ncbi_error_report.txt'.
+If the problem persists, you may consider sending the file
+to 'sra-tools@ncbi.nlm.nih.gov' for assistance.
+=============================================================
+
+2026-05-25T02:48:42 fasterq-dump.3.4.1 err: transfer canceled while allocating buffer within file system module - Cannot KStblHttpFileTimedReadChunked: to=1
+fasterq-dump quit with error code 3
+Attempt 3 failed, retrying in 60s...

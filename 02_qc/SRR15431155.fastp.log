@@ -1,0 +1,54 @@
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 23738049
+total bases: 3560707350
+Q20 bases: 3471634918(97.4985%)
+Q30 bases: 3328604174(93.4815%)
+Q40 bases: 2737050063(76.8682%)
+
+Read2 before filtering:
+total reads: 23738049
+total bases: 3560707350
+Q20 bases: 3340079659(93.8038%)
+Q30 bases: 3053951365(85.7681%)
+Q40 bases: 2247539496(63.1206%)
+
+Read1 after filtering:
+total reads: 23231746
+total bases: 3468581729
+Q20 bases: 3396087867(97.91%)
+Q30 bases: 3268796545(94.2401%)
+Q40 bases: 2704511338(77.9717%)
+
+Read2 after filtering:
+total reads: 23231746
+total bases: 3468553411
+Q20 bases: 3288710541(94.815%)
+Q30 bases: 3023712335(87.175%)
+Q40 bases: 2235593115(64.4532%)
+
+Filtering result:
+reads passed filter: 46463492
+reads failed due to low quality: 983202
+reads failed due to too many N: 7230
+reads failed due to too short: 21690
+reads failed due to adapter dimer: 484
+reads with adapter trimmed: 1160694
+bases trimmed due to adapters: 34881420
+
+Duplication rate: 6.64497%
+
+Insert size peak (evaluated by paired-end reads): 269
+
+JSON report: /home/umar/sheep_prolificacy_project/02_qc/SRR15431155.fastp.json
+HTML report: /home/umar/sheep_prolificacy_project/02_qc/SRR15431155.fastp.html
+
+fastp -i /home/umar/sheep_prolificacy_project/01_raw_data/DS1_PRJNA753660/fastq/SRR15431155_1.fastq.gz -I /home/umar/sheep_prolificacy_project/01_raw_data/DS1_PRJNA753660/fastq/SRR15431155_2.fastq.gz -o /home/umar/sheep_prolificacy_project/03_trimmed/SRR15431155_1.trimmed.fastq.gz -O /home/umar/sheep_prolificacy_project/03_trimmed/SRR15431155_2.trimmed.fastq.gz -j /home/umar/sheep_prolificacy_project/02_qc/SRR15431155.fastp.json -h /home/umar/sheep_prolificacy_project/02_qc/SRR15431155.fastp.html --thread 8 --detect_adapter_for_pe --qualified_quality_phred 20 --length_required 36 
+fastp v1.3.3, time used: 91 seconds

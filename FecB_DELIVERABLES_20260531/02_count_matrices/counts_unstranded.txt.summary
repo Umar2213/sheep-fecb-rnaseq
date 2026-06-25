@@ -1,0 +1,15 @@
+Status	/home/umar/sheep_prolificacy_project/04_alignment/SRR15431156/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR15431155/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR15431154/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR15431153/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR15431152/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR15431151/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR15431150/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR15431149/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR15431148/Aligned.sortedByCoord.out.bam
+Assigned	17630956	19055383	20226096	17316222	20247735	22170366	21512839	22609362	21117689
+Unassigned_Unmapped	0	0	0	0	0	0	0	0	0
+Unassigned_Read_Type	0	0	0	0	0	0	0	0	0
+Unassigned_Singleton	0	0	0	0	0	0	0	0	0
+Unassigned_MappingQuality	0	0	0	0	0	0	0	0	0
+Unassigned_Chimera	0	0	0	0	0	0	0	0	0
+Unassigned_FragmentLength	0	0	0	0	0	0	0	0	0
+Unassigned_Duplicate	0	0	0	0	0	0	0	0	0
+Unassigned_MultiMapping	1978590	1946304	2222486	1890345	2121566	2380925	2299243	2241367	2275978
+Unassigned_Secondary	0	0	0	0	0	0	0	0	0
+Unassigned_NonSplit	0	0	0	0	0	0	0	0	0
+Unassigned_NoFeatures	2183237	2301881	1726077	2184032	2393961	2781157	2078486	2596537	2462310
+Unassigned_Overlapping_Length	0	0	0	0	0	0	0	0	0
+Unassigned_Ambiguity	602140	666775	702340	588588	663518	788702	804559	812577	779736

@@ -1,0 +1,5 @@
+*.bam
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz

@@ -1,0 +1,46 @@
+nohup: ignoring input
+===== SRR12904968 =====
+Reading reference gene model /home/umar/sheep_prolificacy_project/reference/genes.bed ... Done
+Loading SAM/BAM file ...  Total 400000 usable reads were sampled
+
+
+This is PairEnd Data
+Fraction of reads failed to determine: 0.0482
+Fraction of reads explained by "1++,1--,2+-,2-+": 0.0100
+Fraction of reads explained by "1+-,1-+,2++,2--": 0.9419
+===== SRR12904969 =====
+Reading reference gene model /home/umar/sheep_prolificacy_project/reference/genes.bed ... Done
+Loading SAM/BAM file ...  Total 400000 usable reads were sampled
+
+
+This is PairEnd Data
+Fraction of reads failed to determine: 0.0498
+Fraction of reads explained by "1++,1--,2+-,2-+": 0.0087
+Fraction of reads explained by "1+-,1-+,2++,2--": 0.9415
+===== SRR15431148 =====
+Reading reference gene model /home/umar/sheep_prolificacy_project/reference/genes.bed ... Done
+Loading SAM/BAM file ...  Total 400000 usable reads were sampled
+
+
+This is PairEnd Data
+Fraction of reads failed to determine: 0.0335
+Fraction of reads explained by "1++,1--,2+-,2-+": 0.4807
+Fraction of reads explained by "1+-,1-+,2++,2--": 0.4858
+===== SRR15431149 =====
+Reading reference gene model /home/umar/sheep_prolificacy_project/reference/genes.bed ... Done
+Loading SAM/BAM file ...  Total 400000 usable reads were sampled
+
+
+This is PairEnd Data
+Fraction of reads failed to determine: 0.0318
+Fraction of reads explained by "1++,1--,2+-,2-+": 0.4825
+Fraction of reads explained by "1+-,1-+,2++,2--": 0.4857
+===== SRR32413161 =====
+Reading reference gene model /home/umar/sheep_prolificacy_project/reference/genes.bed ... Done
+Loading SAM/BAM file ...  Total 400000 usable reads were sampled
+
+
+This is PairEnd Data
+Fraction of reads failed to determine: 0.0385
+Fraction of reads explained by "1++,1--,2+-,2-+": 0.0196
+Fraction of reads explained by "1+-,1-+,2++,2--": 0.9419

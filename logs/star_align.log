@@ -1,0 +1,60 @@
+	STAR --runThreadN 16 --genomeDir /home/umar/sheep_prolificacy_project/reference/STAR_index --readFilesIn /home/umar/sheep_prolificacy_project/03_trimmed/SRR12904969_1.trimmed.fastq.gz /home/umar/sheep_prolificacy_project/03_trimmed/SRR12904969_2.trimmed.fastq.gz --readFilesCommand zcat --outSAMtype BAM SortedByCoordinate --outSAMattributes NH HI AS NM MD --outFileNamePrefix /home/umar/sheep_prolificacy_project/04_alignment/SRR12904969/ --outBAMsortingThreadN 8 --quantMode GeneCounts
+	STAR version: 2.7.10b   compiled: 2022-11-01T09:53:26-04:00 :/home/dobin/data/STAR/STARcode/STAR.master/source
+May 23 16:14:48 ..... started STAR run
+May 23 16:14:48 ..... loading genome
+May 23 16:15:05 ..... started mapping
+May 23 16:21:53 ..... finished mapping
+May 23 16:21:56 ..... started sorting BAM
+May 23 16:23:42 ..... finished successfully
+	STAR --runThreadN 16 --genomeDir /home/umar/sheep_prolificacy_project/reference/STAR_index --readFilesIn /home/umar/sheep_prolificacy_project/03_trimmed/SRR15431149_1.trimmed.fastq.gz /home/umar/sheep_prolificacy_project/03_trimmed/SRR15431149_2.trimmed.fastq.gz --readFilesCommand zcat --outSAMtype BAM SortedByCoordinate --outSAMattributes NH HI AS NM MD --outFileNamePrefix /home/umar/sheep_prolificacy_project/04_alignment/SRR15431149/ --outBAMsortingThreadN 8 --quantMode GeneCounts
+	STAR version: 2.7.10b   compiled: 2022-11-01T09:53:26-04:00 :/home/dobin/data/STAR/STARcode/STAR.master/source
+May 23 16:29:21 ..... started STAR run
+May 23 16:29:21 ..... loading genome
+May 23 16:29:38 ..... started mapping
+May 23 16:33:47 ..... finished mapping
+May 23 16:33:51 ..... started sorting BAM
+May 23 16:34:40 ..... finished successfully
+	STAR --runThreadN 16 --genomeDir /home/umar/sheep_prolificacy_project/reference/STAR_index --readFilesIn /home/umar/sheep_prolificacy_project/03_trimmed/SRR15431148_1.trimmed.fastq.gz /home/umar/sheep_prolificacy_project/03_trimmed/SRR15431148_2.trimmed.fastq.gz --readFilesCommand zcat --outSAMtype BAM SortedByCoordinate --outSAMattributes NH HI AS NM MD --outFileNamePrefix /home/umar/sheep_prolificacy_project/04_alignment/SRR15431148/ --outBAMsortingThreadN 8 --quantMode GeneCounts
+	STAR version: 2.7.10b   compiled: 2022-11-01T09:53:26-04:00 :/home/dobin/data/STAR/STARcode/STAR.master/source
+May 23 16:39:16 ..... started STAR run
+May 23 16:39:16 ..... loading genome
+May 23 16:39:29 ..... started mapping
+May 23 16:43:19 ..... finished mapping
+May 23 16:43:23 ..... started sorting BAM
+May 23 16:44:04 ..... finished successfully
+	STAR --runThreadN 16 --genomeDir /home/umar/sheep_prolificacy_project/reference/STAR_index --readFilesIn /home/umar/sheep_prolificacy_project/03_trimmed/SRR32413161_1.trimmed.fastq.gz /home/umar/sheep_prolificacy_project/03_trimmed/SRR32413161_2.trimmed.fastq.gz --readFilesCommand zcat --outSAMtype BAM SortedByCoordinate --outSAMattributes NH HI AS NM MD --outFileNamePrefix /home/umar/sheep_prolificacy_project/04_alignment/SRR32413161/ --outBAMsortingThreadN 8 --quantMode GeneCounts
+	STAR version: 2.7.10b   compiled: 2022-11-01T09:53:26-04:00 :/home/dobin/data/STAR/STARcode/STAR.master/source
+May 24 07:57:57 ..... started STAR run
+May 24 07:57:57 ..... loading genome
+May 24 07:58:13 ..... started mapping
+May 24 08:05:38 ..... finished mapping
+May 24 08:05:43 ..... started sorting BAM
+May 24 08:06:50 ..... finished successfully
+	STAR --runThreadN 16 --genomeDir /home/umar/sheep_prolificacy_project/reference/STAR_index --readFilesIn /home/umar/sheep_prolificacy_project/03_trimmed/SRR32413160_1.trimmed.fastq.gz /home/umar/sheep_prolificacy_project/03_trimmed/SRR32413160_2.trimmed.fastq.gz --readFilesCommand zcat --outSAMtype BAM SortedByCoordinate --outSAMattributes NH HI AS NM MD --outFileNamePrefix /home/umar/sheep_prolificacy_project/04_alignment/SRR32413160/ --outBAMsortingThreadN 8 --quantMode GeneCounts
+	STAR version: 2.7.10b   compiled: 2022-11-01T09:53:26-04:00 :/home/dobin/data/STAR/STARcode/STAR.master/source
+May 24 08:13:23 ..... started STAR run
+May 24 08:13:23 ..... loading genome
+May 24 08:13:35 ..... started mapping
+
+gzip: /home/umar/sheep_prolificacy_project/03_trimmed/SRR32413160_2.trimmed.fastq.gz: unexpected end of file
+
+EXITING because of FATAL ERROR in reads input: quality string length is not equal to sequence length
+@SRR32413160.14749405
+CTGGGGAGAAGAAAGAAAGAGGAGAGAACATATATTTCACAGGAGAGAGAA
+
+SOLUTION: fix your fastq file
+
+May 24 08:15:25 ...... FATAL ERROR, exiting
+	STAR --runThreadN 16 --genomeDir /home/umar/sheep_prolificacy_project/reference/STAR_index --readFilesIn /home/umar/sheep_prolificacy_project/03_trimmed/SRR32413158_1.trimmed.fastq.gz /home/umar/sheep_prolificacy_project/03_trimmed/SRR32413158_2.trimmed.fastq.gz --readFilesCommand zcat --outSAMtype BAM SortedByCoordinate --outSAMattributes NH HI AS NM MD --outFileNamePrefix /home/umar/sheep_prolificacy_project/04_alignment/SRR32413158/ --outBAMsortingThreadN 8 --quantMode GeneCounts
+	STAR version: 2.7.10b   compiled: 2022-11-01T09:53:26-04:00 :/home/dobin/data/STAR/STARcode/STAR.master/source
+May 24 10:21:28 ..... started STAR run
+May 24 10:21:28 ..... loading genome
+May 24 10:21:41 ..... started mapping
+
+EXITING because of FATAL ERROR in reads input: quality string length is not equal to sequence length
+@SRR32413158.16152001
++
+IIII9IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII9IIIIIIIII
+SOLUTION: fix your fastq file
+
+May 24 10:24:11 ...... FATAL ERROR, exiting

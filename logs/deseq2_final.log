@@ -1,0 +1,138 @@
+Loading required package: S4Vectors
+Loading required package: stats4
+Loading required package: BiocGenerics
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, setdiff, sort,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+
+Attaching package: ‘S4Vectors’
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+Loading required package: IRanges
+Loading required package: GenomicRanges
+Loading required package: GenomeInfoDb
+Loading required package: SummarizedExperiment
+Loading required package: MatrixGenerics
+Loading required package: matrixStats
+
+Attaching package: ‘MatrixGenerics’
+
+The following objects are masked from ‘package:matrixStats’:
+
+    colAlls, colAnyNAs, colAnys, colAvgsPerRowSet, colCollapse,
+    colCounts, colCummaxs, colCummins, colCumprods, colCumsums,
+    colDiffs, colIQRDiffs, colIQRs, colLogSumExps, colMadDiffs,
+    colMads, colMaxs, colMeans2, colMedians, colMins, colOrderStats,
+    colProds, colQuantiles, colRanges, colRanks, colSdDiffs, colSds,
+    colSums2, colTabulates, colVarDiffs, colVars, colWeightedMads,
+    colWeightedMeans, colWeightedMedians, colWeightedSds,
+    colWeightedVars, rowAlls, rowAnyNAs, rowAnys, rowAvgsPerColSet,
+    rowCollapse, rowCounts, rowCummaxs, rowCummins, rowCumprods,
+    rowCumsums, rowDiffs, rowIQRDiffs, rowIQRs, rowLogSumExps,
+    rowMadDiffs, rowMads, rowMaxs, rowMeans2, rowMedians, rowMins,
+    rowOrderStats, rowProds, rowQuantiles, rowRanges, rowRanks,
+    rowSdDiffs, rowSds, rowSums2, rowTabulates, rowVarDiffs, rowVars,
+    rowWeightedMads, rowWeightedMeans, rowWeightedMedians,
+    rowWeightedSds, rowWeightedVars
+
+Loading required package: Biobase
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+
+Attaching package: ‘Biobase’
+
+The following object is masked from ‘package:MatrixGenerics’:
+
+    rowMedians
+
+The following objects are masked from ‘package:matrixStats’:
+
+    anyMissing, rowMedians
+
+estimating size factors
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+using 'ashr' for LFC shrinkage. If used in published research, please cite:
+    Stephens, M. (2016) False discovery rates: a new deal. Biostatistics, 18:2.
+    https://doi.org/10.1093/biostatistics/kxw041
+=== FINAL RESULTS ===
+FDR < 0.05 DEGs: 51 
+  Up in BB: 20 
+  Down in BB: 31 
+Nominal p<0.05: 2216 genes
+
+Top 10 DEGs:
+                  gene_id    baseMean log2FoldChange       pvalue        padj
+FBLN1               FBLN1   630.52898     -0.4472184 3.945300e-07 0.003486067
+RIDA                 RIDA  2153.10656      0.2955924 3.556109e-07 0.003486067
+FOXL2               FOXL2    30.17089     -1.3303833 1.100796e-06 0.006484421
+ATP6V0E1         ATP6V0E1   923.01436     -0.2261360 2.530529e-06 0.011179876
+TTLL7               TTLL7 16551.82467      0.1880409 6.731010e-06 0.013216712
+COL18A1           COL18A1   925.09626     -0.2273814 6.084894e-06 0.013216712
+FOS                   FOS   685.45672     -0.3635514 6.660855e-06 0.013216712
+DCAF13             DCAF13   918.64478      0.2159113 5.874817e-06 0.013216712
+LOC101107641 LOC101107641   720.66252     -0.2868902 6.092112e-06 0.013216712
+RNF130             RNF130  5363.98210      0.1731411 1.053521e-05 0.016925296
+using ntop=500 top features by variance
+Fontconfig warning: using without calling FcInit()
+Error in `geom_text()`:
+! Problem while computing aesthetics.
+ℹ Error occurred in the 3rd layer.
+Caused by error:
+! object 'neg_log10_p' not found
+Backtrace:
+     ▆
+  1. ├─ggplot2::ggsave(...)
+  2. │ └─base::lapply(plot, grid.draw)
+  3. │   ├─grid (local) FUN(X[[i]], ...)
+  4. │   └─ggplot2 (local) `grid.draw.ggplot2::ggplot`(X[[i]], ...)
+  5. │     ├─base::print(x)
+  6. │     └─ggplot2 (local) `print.ggplot2::ggplot`(x)
+  7. │       ├─ggplot2::ggplot_build(x)
+  8. │       └─ggplot2 (local) `ggplot_build.ggplot2::ggplot`(x)
+  9. │         └─ggplot2:::by_layer(...)
+ 10. │           ├─rlang::try_fetch(...)
+ 11. │           │ ├─base::tryCatch(...)
+ 12. │           │ │ └─base (local) tryCatchList(expr, classes, parentenv, handlers)
+ 13. │           │ │   └─base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+ 14. │           │ │     └─base (local) doTryCatch(return(expr), name, parentenv, handler)
+ 15. │           │ └─base::withCallingHandlers(...)
+ 16. │           └─ggplot2 (local) f(l = layers[[i]], d = data[[i]])
+ 17. │             └─l$compute_aesthetics(d, plot)
+ 18. │               └─ggplot2 (local) compute_aesthetics(..., self = self)
+ 19. │                 └─ggplot2:::eval_aesthetics(aesthetics, data)
+ 20. │                   └─base::lapply(aesthetics, eval_tidy, data = data, env = env)
+ 21. │                     └─rlang (local) FUN(X[[i]], ...)
+ 22. └─base::.handleSimpleError(...)
+ 23.   └─rlang (local) h(simpleError(msg, call))
+ 24.     └─handlers[[1L]](cnd)
+ 25.       └─cli::cli_abort(...)
+ 26.         └─rlang::abort(...)
+Execution halted

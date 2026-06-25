@@ -1,0 +1,8 @@
+	STAR --runThreadN 8 --genomeDir /home/umar/sheep_prolificacy_project/reference/STAR_index --readFilesIn /home/umar/sheep_prolificacy_project/03_trimmed/SRR32413163_1.trimmed.fastq.gz /home/umar/sheep_prolificacy_project/03_trimmed/SRR32413163_2.trimmed.fastq.gz --readFilesCommand zcat --outFileNamePrefix /home/umar/sheep_prolificacy_project/04_alignment/SRR32413163/ --outSAMtype BAM SortedByCoordinate --outSAMstrandField intronMotif --outBAMsortingThreadN 4 --outTmpDir /issd/umar_star_tmp/SRR32413163_871694 --outFilterMultimapNmax 20 --limitBAMsortRAM 35000000000
+	STAR version: 2.7.10b   compiled: 2022-11-01T09:53:26-04:00 :/home/dobin/data/STAR/STARcode/STAR.master/source
+May 28 18:31:21 ..... started STAR run
+May 28 18:31:21 ..... loading genome
+May 28 18:31:39 ..... started mapping
+May 28 18:45:53 ..... finished mapping
+May 28 18:45:59 ..... started sorting BAM
+May 28 18:47:45 ..... finished successfully

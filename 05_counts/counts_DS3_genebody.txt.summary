@@ -1,0 +1,15 @@
+Status	/home/umar/sheep_prolificacy_project/04_alignment/SRR13165326/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR13165327/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR13165328/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR13165329/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR13165330/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR13165331/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR13165332/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR13165333/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR13165334/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR13165335/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR13165336/Aligned.sortedByCoord.out.bam	/home/umar/sheep_prolificacy_project/04_alignment/SRR13165337/Aligned.sortedByCoord.out.bam
+Assigned	36096918	31163223	31392245	28701057	31531282	31648665	31935949	34002638	35422574	38648362	31275888	33378609
+Unassigned_Unmapped	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_Read_Type	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_Singleton	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_MappingQuality	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_Chimera	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_FragmentLength	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_Duplicate	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_MultiMapping	12696400	17026198	9357672	14922531	16506237	16954184	26358079	12401644	16941231	20861963	19648879	16277168
+Unassigned_Secondary	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_NonSplit	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_NoFeatures	5554305	5928355	7221897	6814633	9033318	7741098	8218724	6808931	7703578	6427502	6288374	5293549
+Unassigned_Overlapping_Length	0	0	0	0	0	0	0	0	0	0	0	0
+Unassigned_Ambiguity	584357	545108	491347	449210	576648	587052	584803	576442	586274	711629	551688	574448

@@ -1,0 +1,56 @@
+Detecting adapter sequence for read1...
+>Nextera_LMP_Read1_External_Adapter | >Illumina Multiplexing Index Sequencing Primer
+GATCGGAAGAGCACACGTCTGAACTCCAGTCAC
+
+Detecting adapter sequence for read2...
+>Nextera_LMP_Read2_External_Adapter
+GATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 64304311
+total bases: 9645646650
+Q20 bases: 9404311033(97.498%)
+Q30 bases: 9017861712(93.4915%)
+Q40 bases: 7386700446(76.5807%)
+
+Read2 before filtering:
+total reads: 64304311
+total bases: 9645646650
+Q20 bases: 9117823310(94.5279%)
+Q30 bases: 8450381517(87.6082%)
+Q40 bases: 6398191283(66.3324%)
+
+Read1 after filtering:
+total reads: 62565982
+total bases: 9350389677
+Q20 bases: 9166342575(98.0317%)
+Q30 bases: 8822605697(94.3555%)
+Q40 bases: 7265601862(77.7037%)
+
+Read2 after filtering:
+total reads: 62565982
+total bases: 9350062432
+Q20 bases: 8952414216(95.7471%)
+Q30 bases: 8345736000(89.2586%)
+Q40 bases: 6342699690(67.8359%)
+
+Filtering result:
+reads passed filter: 125131964
+reads failed due to low quality: 2593066
+reads failed due to too many N: 44852
+reads failed due to too short: 42470
+reads failed due to adapter dimer: 796270
+reads with adapter trimmed: 3655604
+bases trimmed due to adapters: 193485132
+reads corrected by overlap analysis: 727962
+bases corrected by overlap analysis: 1651462
+
+Duplication rate: 14.1185%
+
+Insert size peak (evaluated by paired-end reads): 155
+
+JSON report: /home/umar/sheep_prolificacy_project/02_qc/SRR12904968_fastp.json
+HTML report: /home/umar/sheep_prolificacy_project/02_qc/SRR12904968_fastp.html
+
+fastp -i /home/umar/sheep_prolificacy_project/01_raw_data/DS2_PRJNA672275/fastq/SRR12904968_1.fastq.gz -I /home/umar/sheep_prolificacy_project/01_raw_data/DS2_PRJNA672275/fastq/SRR12904968_2.fastq.gz -o /home/umar/sheep_prolificacy_project/03_trimmed/SRR12904968_1.trimmed.fastq.gz -O /home/umar/sheep_prolificacy_project/03_trimmed/SRR12904968_2.trimmed.fastq.gz --json /home/umar/sheep_prolificacy_project/02_qc/SRR12904968_fastp.json --html /home/umar/sheep_prolificacy_project/02_qc/SRR12904968_fastp.html --thread 8 --detect_adapter_for_pe --correction 
+fastp v1.3.3, time used: 231 seconds

@@ -1,0 +1,955 @@
+[18:18:49] SRR12904963: prefetch START
+2026-05-24T10:18:49 prefetch.3.4.1: 1) Resolving 'SRR12904963'...
+2026-05-24T10:18:52 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-24T10:18:53 prefetch.3.4.1: 1) Downloading 'SRR12904963'...
+2026-05-24T10:18:53 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-24T10:18:53 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-24T14:13:11 prefetch.3.4.1 int: timeout exhausted while reading file within network system module - Failed to stream 'SRR12904963': reading as file...
+2026-05-24T16:45:22 prefetch.3.4.1:  HTTPS download succeed
+2026-05-24T16:45:36 prefetch.3.4.1:  'SRR12904963' is valid: 7973074812 bytes were loaded from 92593241
+2026-05-24T16:45:36 prefetch.3.4.1: 1) 'SRR12904963' was downloaded successfully
+2026-05-24T16:45:36 prefetch.3.4.1: 1) Resolving 'SRR12904963's dependencies...
+2026-05-24T16:45:36 prefetch.3.4.1: 'SRR12904963' has 0 unresolved dependencies
+2026-05-24T16:45:36 vdb-validate.3.4.1 info: Database 'SRR12904963.sra' metadata: md5 ok
+2026-05-24T16:45:36 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-24T16:45:36 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-24T16:45:44 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-24T16:45:55 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-24T16:45:55 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR12904963/SRR12904963.sra' contains only unaligned reads
+2026-05-24T16:45:55 vdb-validate.3.4.1 info: Database 'SRR12904963.sra' is consistent
+[00:45:55] SRR12904963: extracting
+spots read      : 63,272,223
+reads read      : 126,544,446
+reads written   : 126,544,446
+[00:55:30] SRR12904963: DONE
+[00:55:30] SRR12904964: prefetch START
+2026-05-24T16:55:30 prefetch.3.4.1: 1) Resolving 'SRR12904964'...
+2026-05-24T16:55:32 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-24T16:55:34 prefetch.3.4.1: 1) Downloading 'SRR12904964'...
+2026-05-24T16:55:34 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-24T16:55:34 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-24T17:38:23 prefetch.3.4.1 int: error unknown while reading file within network system module - Failed to stream 'SRR12904964': reading as file...
+2026-05-24T18:27:49 prefetch.3.4.1 err: timeout exhausted while creating file within network system module - Cannot KStblHttpFileRead: retrying...
+2026-05-24T18:29:51 prefetch.3.4.1 err: no error - KStblHttpFileRead success
+2026-05-24T18:33:49 prefetch.3.4.1 err: timeout exhausted while creating file within network system module - Cannot KStblHttpFileRead: retrying...
+2026-05-24T18:33:51 prefetch.3.4.1 err: no error - KStblHttpFileRead success
+2026-05-24T19:22:43 prefetch.3.4.1:  HTTPS download succeed
+2026-05-24T19:22:55 prefetch.3.4.1:  'SRR12904964' is valid: 6981256245 bytes were loaded from 53720611
+2026-05-24T19:22:55 prefetch.3.4.1: 1) 'SRR12904964' was downloaded successfully
+2026-05-24T19:22:55 prefetch.3.4.1: 1) Resolving 'SRR12904964's dependencies...
+2026-05-24T19:22:55 prefetch.3.4.1: 'SRR12904964' has 0 unresolved dependencies
+2026-05-24T19:22:55 vdb-validate.3.4.1 info: Database 'SRR12904964.sra' metadata: md5 ok
+2026-05-24T19:22:55 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-24T19:22:55 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-24T19:23:01 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-24T19:23:09 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-24T19:23:09 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR12904964/SRR12904964.sra' contains only unaligned reads
+2026-05-24T19:23:09 vdb-validate.3.4.1 info: Database 'SRR12904964.sra' is consistent
+[03:23:09] SRR12904964: extracting
+spots read      : 56,370,929
+reads read      : 112,741,858
+reads written   : 112,741,858
+[03:31:32] SRR12904964: DONE
+[03:31:32] SRR12904965: prefetch START
+2026-05-24T19:31:32 prefetch.3.4.1: 1) Resolving 'SRR12904965'...
+2026-05-24T19:31:34 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-24T19:31:35 prefetch.3.4.1: 1) Downloading 'SRR12904965'...
+2026-05-24T19:31:35 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-24T19:31:35 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-24T19:40:42 prefetch.3.4.1:  HTTPS download succeed
+2026-05-24T19:40:53 prefetch.3.4.1:  'SRR12904965' is valid: 6725547876 bytes were streamed from 6725543479
+2026-05-24T19:40:53 prefetch.3.4.1: 1) 'SRR12904965' was downloaded successfully
+2026-05-24T19:40:53 prefetch.3.4.1: 1) Resolving 'SRR12904965's dependencies...
+2026-05-24T19:40:53 prefetch.3.4.1: 'SRR12904965' has 0 unresolved dependencies
+2026-05-24T19:40:53 vdb-validate.3.4.1 info: Database 'SRR12904965.sra' metadata: md5 ok
+2026-05-24T19:40:53 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-24T19:40:53 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-24T19:40:59 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-24T19:41:08 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-24T19:41:08 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR12904965/SRR12904965.sra' contains only unaligned reads
+2026-05-24T19:41:08 vdb-validate.3.4.1 info: Database 'SRR12904965.sra' is consistent
+[03:41:08] SRR12904965: extracting
+spots read      : 53,561,393
+reads read      : 107,122,786
+reads written   : 107,122,786
+[03:49:09] SRR12904965: DONE
+[03:49:09] SRR12904966: prefetch START
+2026-05-24T19:49:09 prefetch.3.4.1: 1) Resolving 'SRR12904966'...
+2026-05-24T19:49:11 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-24T19:49:12 prefetch.3.4.1: 1) Downloading 'SRR12904966'...
+2026-05-24T19:49:12 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-24T19:49:12 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-24T19:58:42 prefetch.3.4.1:  HTTPS download succeed
+2026-05-24T19:58:53 prefetch.3.4.1:  'SRR12904966' is valid: 6501208225 bytes were streamed from 6501206563
+2026-05-24T19:58:53 prefetch.3.4.1: 1) 'SRR12904966' was downloaded successfully
+2026-05-24T19:58:53 prefetch.3.4.1: 1) Resolving 'SRR12904966's dependencies...
+2026-05-24T19:58:53 prefetch.3.4.1: 'SRR12904966' has 0 unresolved dependencies
+2026-05-24T19:58:53 vdb-validate.3.4.1 info: Database 'SRR12904966.sra' metadata: md5 ok
+2026-05-24T19:58:53 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-24T19:58:53 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-24T19:58:59 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-24T19:59:07 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-24T19:59:07 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR12904966/SRR12904966.sra' contains only unaligned reads
+2026-05-24T19:59:07 vdb-validate.3.4.1 info: Database 'SRR12904966.sra' is consistent
+[03:59:07] SRR12904966: extracting
+spots read      : 52,260,706
+reads read      : 104,521,412
+reads written   : 104,521,412
+[04:06:56] SRR12904966: DONE
+[04:06:56] SRR12904967: prefetch START
+2026-05-24T20:06:56 prefetch.3.4.1: 1) Resolving 'SRR12904967'...
+2026-05-24T20:06:58 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-24T20:06:59 prefetch.3.4.1: 1) Downloading 'SRR12904967'...
+2026-05-24T20:06:59 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-24T20:06:59 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-24T20:18:54 prefetch.3.4.1:  HTTPS download succeed
+2026-05-24T20:19:06 prefetch.3.4.1:  'SRR12904967' is valid: 7908067932 bytes were streamed from 7908061731
+2026-05-24T20:19:06 prefetch.3.4.1: 1) 'SRR12904967' was downloaded successfully
+2026-05-24T20:19:06 prefetch.3.4.1: 1) Resolving 'SRR12904967's dependencies...
+2026-05-24T20:19:06 prefetch.3.4.1: 'SRR12904967' has 0 unresolved dependencies
+2026-05-24T20:19:06 vdb-validate.3.4.1 info: Database 'SRR12904967.sra' metadata: md5 ok
+2026-05-24T20:19:06 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-24T20:19:06 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-24T20:19:13 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-24T20:19:23 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-24T20:19:23 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR12904967/SRR12904967.sra' contains only unaligned reads
+2026-05-24T20:19:23 vdb-validate.3.4.1 info: Database 'SRR12904967.sra' is consistent
+[04:19:23] SRR12904967: extracting
+spots read      : 63,276,024
+reads read      : 126,552,048
+reads written   : 126,552,048
+[04:28:54] SRR12904967: DONE
+[04:32:52] SRR12904968: already present and intact, skipping
+[04:36:45] SRR12904969: already present and intact, skipping
+[04:36:45] SRR12904970: prefetch START
+2026-05-24T20:36:45 prefetch.3.4.1: 1) Resolving 'SRR12904970'...
+2026-05-24T20:36:50 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-24T20:36:51 prefetch.3.4.1: 1) Downloading 'SRR12904970'...
+2026-05-24T20:36:51 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-24T20:36:51 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-24T20:50:47 prefetch.3.4.1:  HTTPS download succeed
+2026-05-24T20:51:00 prefetch.3.4.1:  'SRR12904970' is valid: 7971007013 bytes were streamed from 7970991117
+2026-05-24T20:51:00 prefetch.3.4.1: 1) 'SRR12904970' was downloaded successfully
+2026-05-24T20:51:00 prefetch.3.4.1: 1) Resolving 'SRR12904970's dependencies...
+2026-05-24T20:51:00 prefetch.3.4.1: 'SRR12904970' has 0 unresolved dependencies
+2026-05-24T20:51:00 vdb-validate.3.4.1 info: Database 'SRR12904970.sra' metadata: md5 ok
+2026-05-24T20:51:00 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-24T20:51:00 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-24T20:51:07 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-24T20:51:17 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-24T20:51:17 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR12904970/SRR12904970.sra' contains only unaligned reads
+2026-05-24T20:51:17 vdb-validate.3.4.1 info: Database 'SRR12904970.sra' is consistent
+[04:51:17] SRR12904970: extracting
+spots read      : 64,052,603
+reads read      : 128,105,206
+reads written   : 128,105,206
+[05:00:51] SRR12904970: DONE
+[05:00:51] SRR12904971: prefetch START
+2026-05-24T21:00:51 prefetch.3.4.1: 1) Resolving 'SRR12904971'...
+2026-05-24T21:00:53 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-24T21:00:54 prefetch.3.4.1: 1) Downloading 'SRR12904971'...
+2026-05-24T21:00:54 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-24T21:00:54 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-24T21:14:09 prefetch.3.4.1:  HTTPS download succeed
+2026-05-24T21:14:22 prefetch.3.4.1:  'SRR12904971' is valid: 7989926497 bytes were streamed from 7989910574
+2026-05-24T21:14:22 prefetch.3.4.1: 1) 'SRR12904971' was downloaded successfully
+2026-05-24T21:14:22 prefetch.3.4.1: 1) Resolving 'SRR12904971's dependencies...
+2026-05-24T21:14:22 prefetch.3.4.1: 'SRR12904971' has 0 unresolved dependencies
+2026-05-24T21:14:22 vdb-validate.3.4.1 info: Database 'SRR12904971.sra' metadata: md5 ok
+2026-05-24T21:14:22 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-24T21:14:23 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-24T21:14:28 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-24T21:14:37 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-24T21:14:37 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR12904971/SRR12904971.sra' contains only unaligned reads
+2026-05-24T21:14:37 vdb-validate.3.4.1 info: Database 'SRR12904971.sra' is consistent
+[05:14:37] SRR12904971: extracting
+spots read      : 63,784,950
+reads read      : 127,569,900
+reads written   : 127,569,900
+[05:24:13] SRR12904971: DONE
+[05:24:13] SRR12904972: prefetch START
+2026-05-24T21:24:13 prefetch.3.4.1: 1) Resolving 'SRR12904972'...
+2026-05-24T21:24:15 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-24T21:24:16 prefetch.3.4.1: 1) Downloading 'SRR12904972'...
+2026-05-24T21:24:16 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-24T21:24:16 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-24T21:37:24 prefetch.3.4.1:  HTTPS download succeed
+2026-05-24T21:37:37 prefetch.3.4.1:  'SRR12904972' is valid: 8386216892 bytes were streamed from 8386213430
+2026-05-24T21:37:37 prefetch.3.4.1: 1) 'SRR12904972' was downloaded successfully
+2026-05-24T21:37:37 prefetch.3.4.1: 1) Resolving 'SRR12904972's dependencies...
+2026-05-24T21:37:37 prefetch.3.4.1: 'SRR12904972' has 0 unresolved dependencies
+2026-05-24T21:37:37 vdb-validate.3.4.1 info: Database 'SRR12904972.sra' metadata: md5 ok
+2026-05-24T21:37:37 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-24T21:37:37 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-24T21:37:45 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-24T21:37:56 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-24T21:37:57 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR12904972/SRR12904972.sra' contains only unaligned reads
+2026-05-24T21:37:57 vdb-validate.3.4.1 info: Database 'SRR12904972.sra' is consistent
+[05:37:57] SRR12904972: extracting
+spots read      : 66,701,014
+reads read      : 133,402,028
+reads written   : 133,402,028
+[05:47:57] SRR12904972: DONE
+[05:47:57] SRR12904973: prefetch START
+2026-05-24T21:47:57 prefetch.3.4.1: 1) Resolving 'SRR12904973'...
+2026-05-24T21:47:59 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-24T21:48:00 prefetch.3.4.1: 1) Downloading 'SRR12904973'...
+2026-05-24T21:48:00 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-24T21:48:00 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-24T21:59:34 prefetch.3.4.1:  HTTPS download succeed
+2026-05-24T21:59:46 prefetch.3.4.1:  'SRR12904973' is valid: 7042802829 bytes were streamed from 7042791971
+2026-05-24T21:59:46 prefetch.3.4.1: 1) 'SRR12904973' was downloaded successfully
+2026-05-24T21:59:46 prefetch.3.4.1: 1) Resolving 'SRR12904973's dependencies...
+2026-05-24T21:59:46 prefetch.3.4.1: 'SRR12904973' has 0 unresolved dependencies
+2026-05-24T21:59:46 vdb-validate.3.4.1 info: Database 'SRR12904973.sra' metadata: md5 ok
+2026-05-24T21:59:46 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-24T21:59:46 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-24T21:59:52 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-24T22:00:00 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-24T22:00:00 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR12904973/SRR12904973.sra' contains only unaligned reads
+2026-05-24T22:00:00 vdb-validate.3.4.1 info: Database 'SRR12904973.sra' is consistent
+[06:00:00] SRR12904973: extracting
+spots read      : 58,904,341
+reads read      : 117,808,682
+reads written   : 117,808,682
+[06:08:40] SRR12904973: DONE
+[06:11:38] SRR12904974: already present and intact, skipping
+[06:11:38] SRR13165326: prefetch START
+2026-05-24T22:11:38 prefetch.3.4.1: 1) Resolving 'SRR13165326'...
+2026-05-24T22:11:40 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-24T22:11:41 prefetch.3.4.1: 1) Downloading 'SRR13165326'...
+2026-05-24T22:11:41 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-24T22:11:41 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-24T22:21:02 prefetch.3.4.1:  HTTPS download succeed
+2026-05-24T22:21:11 prefetch.3.4.1:  'SRR13165326' is valid: 5398006644 bytes were streamed from 5397993809
+2026-05-24T22:21:11 prefetch.3.4.1: 1) 'SRR13165326' was downloaded successfully
+2026-05-24T22:21:11 prefetch.3.4.1: 1) Resolving 'SRR13165326's dependencies...
+2026-05-24T22:21:11 prefetch.3.4.1: 'SRR13165326' has 0 unresolved dependencies
+2026-05-24T22:21:11 vdb-validate.3.4.1 info: Database 'SRR13165326.sra' metadata: md5 ok
+2026-05-24T22:21:11 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-24T22:21:11 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-24T22:21:15 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-24T22:21:23 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-24T22:21:23 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR13165326/SRR13165326.sra' contains only unaligned reads
+2026-05-24T22:21:23 vdb-validate.3.4.1 info: Database 'SRR13165326.sra' is consistent
+[06:21:23] SRR13165326: extracting
+spots read      : 48,098,181
+reads read      : 96,196,362
+reads written   : 96,196,362
+[06:27:57] SRR13165326: DONE
+[06:27:57] SRR13165327: prefetch START
+2026-05-24T22:27:57 prefetch.3.4.1: 1) Resolving 'SRR13165327'...
+2026-05-24T22:27:59 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-24T22:28:00 prefetch.3.4.1: 1) Downloading 'SRR13165327'...
+2026-05-24T22:28:00 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-24T22:28:00 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-24T22:35:42 prefetch.3.4.1:  HTTPS download succeed
+2026-05-24T22:35:51 prefetch.3.4.1:  'SRR13165327' is valid: 5287650633 bytes were streamed from 5287645197
+2026-05-24T22:35:51 prefetch.3.4.1: 1) 'SRR13165327' was downloaded successfully
+2026-05-24T22:35:51 prefetch.3.4.1: 1) Resolving 'SRR13165327's dependencies...
+2026-05-24T22:35:51 prefetch.3.4.1: 'SRR13165327' has 0 unresolved dependencies
+2026-05-24T22:35:51 vdb-validate.3.4.1 info: Database 'SRR13165327.sra' metadata: md5 ok
+2026-05-24T22:35:51 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-24T22:35:51 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-24T22:35:55 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-24T22:36:02 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-24T22:36:02 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-24T22:36:02 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR13165327/SRR13165327.sra' contains only unaligned reads
+2026-05-24T22:36:03 vdb-validate.3.4.1 info: Database 'SRR13165327.sra' is consistent
+[06:36:03] SRR13165327: extracting
+spots read      : 45,090,734
+reads read      : 90,181,468
+reads written   : 90,181,468
+[06:42:14] SRR13165327: DONE
+[06:42:15] SRR13165328: prefetch START
+2026-05-24T22:42:15 prefetch.3.4.1: 1) Resolving 'SRR13165328'...
+2026-05-24T22:42:17 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-24T22:42:18 prefetch.3.4.1: 1) Downloading 'SRR13165328'...
+2026-05-24T22:42:18 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-24T22:42:18 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-24T22:50:03 prefetch.3.4.1:  HTTPS download succeed
+2026-05-24T22:50:12 prefetch.3.4.1:  'SRR13165328' is valid: 5425679789 bytes were streamed from 5425664547
+2026-05-24T22:50:12 prefetch.3.4.1: 1) 'SRR13165328' was downloaded successfully
+2026-05-24T22:50:12 prefetch.3.4.1: 1) Resolving 'SRR13165328's dependencies...
+2026-05-24T22:50:12 prefetch.3.4.1: 'SRR13165328' has 0 unresolved dependencies
+2026-05-24T22:50:12 vdb-validate.3.4.1 info: Database 'SRR13165328.sra' metadata: md5 ok
+2026-05-24T22:50:12 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-24T22:50:12 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-24T22:50:17 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-24T22:50:24 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-24T22:50:24 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-24T22:50:24 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR13165328/SRR13165328.sra' contains only unaligned reads
+2026-05-24T22:50:24 vdb-validate.3.4.1 info: Database 'SRR13165328.sra' is consistent
+[06:50:24] SRR13165328: extracting
+spots read      : 44,294,130
+reads read      : 88,588,260
+reads written   : 88,588,260
+[06:56:50] SRR13165328: DONE
+[06:56:50] SRR13165329: prefetch START
+2026-05-24T22:56:50 prefetch.3.4.1: 1) Resolving 'SRR13165329'...
+2026-05-24T22:56:53 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-24T22:56:54 prefetch.3.4.1: 1) Downloading 'SRR13165329'...
+2026-05-24T22:56:54 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-24T22:56:54 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-24T23:04:17 prefetch.3.4.1:  HTTPS download succeed
+2026-05-24T23:04:25 prefetch.3.4.1:  'SRR13165329' is valid: 5039093502 bytes were streamed from 5039087159
+2026-05-24T23:04:25 prefetch.3.4.1: 1) 'SRR13165329' was downloaded successfully
+2026-05-24T23:04:25 prefetch.3.4.1: 1) Resolving 'SRR13165329's dependencies...
+2026-05-24T23:04:25 prefetch.3.4.1: 'SRR13165329' has 0 unresolved dependencies
+2026-05-24T23:04:25 vdb-validate.3.4.1 info: Database 'SRR13165329.sra' metadata: md5 ok
+2026-05-24T23:04:25 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-24T23:04:25 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-24T23:04:29 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-24T23:04:36 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-24T23:04:36 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-24T23:04:36 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR13165329/SRR13165329.sra' contains only unaligned reads
+2026-05-24T23:04:36 vdb-validate.3.4.1 info: Database 'SRR13165329.sra' is consistent
+[07:04:36] SRR13165329: extracting
+spots read      : 42,367,906
+reads read      : 84,735,812
+reads written   : 84,735,812
+[07:10:31] SRR13165329: DONE
+[07:10:31] SRR13165330: prefetch START
+2026-05-24T23:10:31 prefetch.3.4.1: 1) Resolving 'SRR13165330'...
+2026-05-24T23:10:33 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-24T23:10:34 prefetch.3.4.1: 1) Downloading 'SRR13165330'...
+2026-05-24T23:10:34 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-24T23:10:34 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-24T23:20:11 prefetch.3.4.1:  HTTPS download succeed
+2026-05-24T23:20:20 prefetch.3.4.1:  'SRR13165330' is valid: 5895488326 bytes were streamed from 5895475747
+2026-05-24T23:20:20 prefetch.3.4.1: 1) 'SRR13165330' was downloaded successfully
+2026-05-24T23:20:20 prefetch.3.4.1: 1) Resolving 'SRR13165330's dependencies...
+2026-05-24T23:20:20 prefetch.3.4.1: 'SRR13165330' has 0 unresolved dependencies
+2026-05-24T23:20:20 vdb-validate.3.4.1 info: Database 'SRR13165330.sra' metadata: md5 ok
+2026-05-24T23:20:20 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-24T23:20:20 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-24T23:20:25 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-24T23:20:33 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-24T23:20:33 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-24T23:20:33 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR13165330/SRR13165330.sra' contains only unaligned reads
+2026-05-24T23:20:33 vdb-validate.3.4.1 info: Database 'SRR13165330.sra' is consistent
+[07:20:33] SRR13165330: extracting
+spots read      : 48,500,631
+reads read      : 97,001,262
+reads written   : 97,001,262
+[07:27:24] SRR13165330: DONE
+[07:27:24] SRR13165331: prefetch START
+2026-05-24T23:27:24 prefetch.3.4.1: 1) Resolving 'SRR13165331'...
+2026-05-24T23:27:26 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-24T23:27:27 prefetch.3.4.1: 1) Downloading 'SRR13165331'...
+2026-05-24T23:27:27 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-24T23:27:27 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-24T23:36:42 prefetch.3.4.1:  HTTPS download succeed
+2026-05-24T23:36:51 prefetch.3.4.1:  'SRR13165331' is valid: 5676508668 bytes were streamed from 5676500058
+2026-05-24T23:36:51 prefetch.3.4.1: 1) 'SRR13165331' was downloaded successfully
+2026-05-24T23:36:51 prefetch.3.4.1: 1) Resolving 'SRR13165331's dependencies...
+2026-05-24T23:36:52 prefetch.3.4.1: 'SRR13165331' has 0 unresolved dependencies
+2026-05-24T23:36:52 vdb-validate.3.4.1 info: Database 'SRR13165331.sra' metadata: md5 ok
+2026-05-24T23:36:52 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-24T23:36:52 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-24T23:36:56 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-24T23:37:04 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-24T23:37:04 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-24T23:37:04 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR13165331/SRR13165331.sra' contains only unaligned reads
+2026-05-24T23:37:04 vdb-validate.3.4.1 info: Database 'SRR13165331.sra' is consistent
+[07:37:04] SRR13165331: extracting
+spots read      : 47,165,221
+reads read      : 94,330,442
+reads written   : 94,330,442
+[07:43:41] SRR13165331: DONE
+[07:43:41] SRR13165332: prefetch START
+2026-05-24T23:43:41 prefetch.3.4.1: 1) Resolving 'SRR13165332'...
+2026-05-24T23:43:43 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-24T23:43:44 prefetch.3.4.1: 1) Downloading 'SRR13165332'...
+2026-05-24T23:43:44 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-24T23:43:44 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-24T23:53:14 prefetch.3.4.1:  HTTPS download succeed
+2026-05-24T23:53:24 prefetch.3.4.1:  'SRR13165332' is valid: 6144811018 bytes were streamed from 6144804407
+2026-05-24T23:53:24 prefetch.3.4.1: 1) 'SRR13165332' was downloaded successfully
+2026-05-24T23:53:24 prefetch.3.4.1: 1) Resolving 'SRR13165332's dependencies...
+2026-05-24T23:53:24 prefetch.3.4.1: 'SRR13165332' has 0 unresolved dependencies
+2026-05-24T23:53:24 vdb-validate.3.4.1 info: Database 'SRR13165332.sra' metadata: md5 ok
+2026-05-24T23:53:24 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-24T23:53:24 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-24T23:53:29 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-24T23:53:36 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-24T23:53:36 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR13165332/SRR13165332.sra' contains only unaligned reads
+2026-05-24T23:53:36 vdb-validate.3.4.1 info: Database 'SRR13165332.sra' is consistent
+[07:53:36] SRR13165332: extracting
+spots read      : 51,139,727
+reads read      : 102,279,454
+reads written   : 102,279,454
+[08:00:33] SRR13165332: DONE
+[08:00:33] SRR13165333: prefetch START
+2026-05-25T00:00:33 prefetch.3.4.1: 1) Resolving 'SRR13165333'...
+2026-05-25T00:00:35 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T00:00:37 prefetch.3.4.1: 1) Downloading 'SRR13165333'...
+2026-05-25T00:00:37 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T00:00:37 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T01:53:40 prefetch.3.4.1 int: timeout exhausted while reading file within network system module - Failed to stream 'SRR13165333': reading as file...
+2026-05-25T02:28:08 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T02:28:18 prefetch.3.4.1:  'SRR13165333' is valid: 5856638963 bytes were loaded from 8893987
+2026-05-25T02:28:18 prefetch.3.4.1: 1) 'SRR13165333' was downloaded successfully
+2026-05-25T02:28:18 prefetch.3.4.1: 1) Resolving 'SRR13165333's dependencies...
+2026-05-25T02:28:18 prefetch.3.4.1: 'SRR13165333' has 0 unresolved dependencies
+2026-05-25T02:28:18 vdb-validate.3.4.1 info: Database 'SRR13165333.sra' metadata: md5 ok
+2026-05-25T02:28:18 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T02:28:18 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T02:28:23 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-25T02:28:31 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T02:28:31 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T02:28:31 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR13165333/SRR13165333.sra' contains only unaligned reads
+2026-05-25T02:28:31 vdb-validate.3.4.1 info: Database 'SRR13165333.sra' is consistent
+[10:28:31] SRR13165333: extracting
+spots read      : 48,013,542
+reads read      : 96,027,084
+reads written   : 96,027,084
+[10:35:24] SRR13165333: DONE
+[10:35:24] SRR13165334: prefetch START
+2026-05-25T02:35:24 prefetch.3.4.1: 1) Resolving 'SRR13165334'...
+2026-05-25T02:35:26 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T02:36:28 prefetch.3.4.1: 1) Downloading 'SRR13165334'...
+2026-05-25T02:36:28 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T02:36:28 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T02:48:17 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T02:48:28 prefetch.3.4.1:  'SRR13165334' is valid: 6210285841 bytes were streamed from 6210279991
+2026-05-25T02:48:28 prefetch.3.4.1: 1) 'SRR13165334' was downloaded successfully
+2026-05-25T02:48:28 prefetch.3.4.1: 1) Resolving 'SRR13165334's dependencies...
+2026-05-25T02:48:28 prefetch.3.4.1: 'SRR13165334' has 0 unresolved dependencies
+2026-05-25T02:48:28 vdb-validate.3.4.1 info: Database 'SRR13165334.sra' metadata: md5 ok
+2026-05-25T02:48:28 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T02:48:28 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T02:48:34 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-25T02:48:42 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T02:48:42 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T02:48:42 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR13165334/SRR13165334.sra' contains only unaligned reads
+2026-05-25T02:48:42 vdb-validate.3.4.1 info: Database 'SRR13165334.sra' is consistent
+[10:48:42] SRR13165334: extracting
+spots read      : 51,275,399
+reads read      : 102,550,798
+reads written   : 102,550,798
+[10:55:54] SRR13165334: DONE
+[10:55:54] SRR13165335: prefetch START
+2026-05-25T02:55:54 prefetch.3.4.1: 1) Resolving 'SRR13165335'...
+2026-05-25T02:55:56 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T02:55:57 prefetch.3.4.1: 1) Downloading 'SRR13165335'...
+2026-05-25T02:55:57 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T02:55:57 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T03:05:42 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T03:05:53 prefetch.3.4.1:  'SRR13165335' is valid: 6401394110 bytes were streamed from 6401386039
+2026-05-25T03:05:53 prefetch.3.4.1: 1) 'SRR13165335' was downloaded successfully
+2026-05-25T03:05:53 prefetch.3.4.1: 1) Resolving 'SRR13165335's dependencies...
+2026-05-25T03:05:53 prefetch.3.4.1: 'SRR13165335' has 0 unresolved dependencies
+2026-05-25T03:05:53 vdb-validate.3.4.1 info: Database 'SRR13165335.sra' metadata: md5 ok
+2026-05-25T03:05:53 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T03:05:53 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T03:05:58 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-25T03:06:07 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T03:06:07 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T03:06:07 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR13165335/SRR13165335.sra' contains only unaligned reads
+2026-05-25T03:06:07 vdb-validate.3.4.1 info: Database 'SRR13165335.sra' is consistent
+[11:06:07] SRR13165335: extracting
+spots read      : 54,694,582
+reads read      : 109,389,164
+reads written   : 109,389,164
+[11:13:33] SRR13165335: DONE
+[11:13:33] SRR13165336: prefetch START
+2026-05-25T03:13:33 prefetch.3.4.1: 1) Resolving 'SRR13165336'...
+2026-05-25T03:13:35 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T03:13:36 prefetch.3.4.1: 1) Downloading 'SRR13165336'...
+2026-05-25T03:13:36 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T03:13:36 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T03:21:17 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T03:21:26 prefetch.3.4.1:  'SRR13165336' is valid: 5422722179 bytes were streamed from 5422709992
+2026-05-25T03:21:26 prefetch.3.4.1: 1) 'SRR13165336' was downloaded successfully
+2026-05-25T03:21:26 prefetch.3.4.1: 1) Resolving 'SRR13165336's dependencies...
+2026-05-25T03:21:26 prefetch.3.4.1: 'SRR13165336' has 0 unresolved dependencies
+2026-05-25T03:21:26 vdb-validate.3.4.1 info: Database 'SRR13165336.sra' metadata: md5 ok
+2026-05-25T03:21:26 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T03:21:26 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T03:21:31 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-25T03:21:39 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T03:21:39 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T03:21:39 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR13165336/SRR13165336.sra' contains only unaligned reads
+2026-05-25T03:21:39 vdb-validate.3.4.1 info: Database 'SRR13165336.sra' is consistent
+[11:21:39] SRR13165336: extracting
+spots read      : 46,504,679
+reads read      : 93,009,358
+reads written   : 93,009,358
+[11:27:57] SRR13165336: DONE
+[11:27:57] SRR13165337: prefetch START
+2026-05-25T03:27:57 prefetch.3.4.1: 1) Resolving 'SRR13165337'...
+2026-05-25T03:28:00 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T03:28:01 prefetch.3.4.1: 1) Downloading 'SRR13165337'...
+2026-05-25T03:28:01 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T03:28:01 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T03:37:06 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T03:37:16 prefetch.3.4.1:  'SRR13165337' is valid: 5410942902 bytes were streamed from 5410932279
+2026-05-25T03:37:16 prefetch.3.4.1: 1) 'SRR13165337' was downloaded successfully
+2026-05-25T03:37:16 prefetch.3.4.1: 1) Resolving 'SRR13165337's dependencies...
+2026-05-25T03:37:16 prefetch.3.4.1: 'SRR13165337' has 0 unresolved dependencies
+2026-05-25T03:37:16 vdb-validate.3.4.1 info: Database 'SRR13165337.sra' metadata: md5 ok
+2026-05-25T03:37:16 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T03:37:16 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T03:37:20 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-25T03:37:28 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T03:37:28 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T03:37:28 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR13165337/SRR13165337.sra' contains only unaligned reads
+2026-05-25T03:37:28 vdb-validate.3.4.1 info: Database 'SRR13165337.sra' is consistent
+[11:37:28] SRR13165337: extracting
+spots read      : 46,320,485
+reads read      : 92,640,970
+reads written   : 92,640,970
+[11:43:41] SRR13165337: DONE
+[11:45:25] SRR15431148: already present and intact, skipping
+[11:47:15] SRR15431149: already present and intact, skipping
+[11:47:15] SRR15431150: prefetch START
+2026-05-25T03:47:15 prefetch.3.4.1: 1) Resolving 'SRR15431150'...
+2026-05-25T03:47:17 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T03:47:18 prefetch.3.4.1: 1) Downloading 'SRR15431150'...
+2026-05-25T03:47:18 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T03:47:18 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T03:55:11 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T03:55:17 prefetch.3.4.1:  'SRR15431150' is valid: 3376156441 bytes were streamed from 3376150075
+2026-05-25T03:55:17 prefetch.3.4.1: 1) 'SRR15431150' was downloaded successfully
+2026-05-25T03:55:17 prefetch.3.4.1: 1) Resolving 'SRR15431150's dependencies...
+2026-05-25T03:55:17 prefetch.3.4.1: 'SRR15431150' has 0 unresolved dependencies
+2026-05-25T03:55:17 vdb-validate.3.4.1 info: Database 'SRR15431150.sra' metadata: md5 ok
+2026-05-25T03:55:17 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T03:55:17 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T03:55:20 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-25T03:55:25 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T03:55:25 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T03:55:25 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR15431150/SRR15431150.sra' contains only unaligned reads
+2026-05-25T03:55:25 vdb-validate.3.4.1 info: Database 'SRR15431150.sra' is consistent
+[11:55:25] SRR15431150: extracting
+spots read      : 26,258,986
+reads read      : 52,517,972
+reads written   : 52,517,972
+[11:59:27] SRR15431150: DONE
+[11:59:27] SRR15431151: prefetch START
+2026-05-25T03:59:27 prefetch.3.4.1: 1) Resolving 'SRR15431151'...
+2026-05-25T03:59:29 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T03:59:30 prefetch.3.4.1: 1) Downloading 'SRR15431151'...
+2026-05-25T03:59:30 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T03:59:30 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T04:05:35 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T04:05:42 prefetch.3.4.1:  'SRR15431151' is valid: 3775434931 bytes were streamed from 3775420433
+2026-05-25T04:05:42 prefetch.3.4.1: 1) 'SRR15431151' was downloaded successfully
+2026-05-25T04:05:42 prefetch.3.4.1: 1) Resolving 'SRR15431151's dependencies...
+2026-05-25T04:05:42 prefetch.3.4.1: 'SRR15431151' has 0 unresolved dependencies
+2026-05-25T04:05:42 vdb-validate.3.4.1 info: Database 'SRR15431151.sra' metadata: md5 ok
+2026-05-25T04:05:42 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T04:05:42 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T04:05:46 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-25T04:05:50 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T04:05:50 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T04:05:50 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR15431151/SRR15431151.sra' contains only unaligned reads
+2026-05-25T04:05:50 vdb-validate.3.4.1 info: Database 'SRR15431151.sra' is consistent
+[12:05:50] SRR15431151: extracting
+spots read      : 29,290,828
+reads read      : 58,581,656
+reads written   : 58,581,656
+[12:10:22] SRR15431151: DONE
+[12:10:22] SRR15431152: prefetch START
+2026-05-25T04:10:22 prefetch.3.4.1: 1) Resolving 'SRR15431152'...
+2026-05-25T04:10:24 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T04:10:25 prefetch.3.4.1: 1) Downloading 'SRR15431152'...
+2026-05-25T04:10:25 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T04:10:25 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T04:16:01 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T04:16:07 prefetch.3.4.1:  'SRR15431152' is valid: 3231583000 bytes were streamed from 3231571515
+2026-05-25T04:16:07 prefetch.3.4.1: 1) 'SRR15431152' was downloaded successfully
+2026-05-25T04:16:07 prefetch.3.4.1: 1) Resolving 'SRR15431152's dependencies...
+2026-05-25T04:16:07 prefetch.3.4.1: 'SRR15431152' has 0 unresolved dependencies
+2026-05-25T04:16:07 vdb-validate.3.4.1 info: Database 'SRR15431152.sra' metadata: md5 ok
+2026-05-25T04:16:07 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T04:16:07 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T04:16:10 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-25T04:16:14 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T04:16:14 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T04:16:14 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR15431152/SRR15431152.sra' contains only unaligned reads
+2026-05-25T04:16:14 vdb-validate.3.4.1 info: Database 'SRR15431152.sra' is consistent
+[12:16:14] SRR15431152: extracting
+spots read      : 25,096,603
+reads read      : 50,193,206
+reads written   : 50,193,206
+[12:20:08] SRR15431152: DONE
+[12:20:08] SRR15431153: prefetch START
+2026-05-25T04:20:08 prefetch.3.4.1: 1) Resolving 'SRR15431153'...
+2026-05-25T04:20:10 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T04:20:11 prefetch.3.4.1: 1) Downloading 'SRR15431153'...
+2026-05-25T04:20:11 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T04:20:11 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T04:24:00 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T04:24:05 prefetch.3.4.1:  'SRR15431153' is valid: 2733983971 bytes were streamed from 2733978171
+2026-05-25T04:24:05 prefetch.3.4.1: 1) 'SRR15431153' was downloaded successfully
+2026-05-25T04:24:05 prefetch.3.4.1: 1) Resolving 'SRR15431153's dependencies...
+2026-05-25T04:24:05 prefetch.3.4.1: 'SRR15431153' has 0 unresolved dependencies
+2026-05-25T04:24:05 vdb-validate.3.4.1 info: Database 'SRR15431153.sra' metadata: md5 ok
+2026-05-25T04:24:05 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T04:24:05 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T04:24:07 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-25T04:24:11 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T04:24:11 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T04:24:11 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR15431153/SRR15431153.sra' contains only unaligned reads
+2026-05-25T04:24:11 vdb-validate.3.4.1 info: Database 'SRR15431153.sra' is consistent
+[12:24:11] SRR15431153: extracting
+spots read      : 21,419,879
+reads read      : 42,839,758
+reads written   : 42,839,758
+[12:27:29] SRR15431153: DONE
+[12:27:29] SRR15431154: prefetch START
+2026-05-25T04:27:29 prefetch.3.4.1: 1) Resolving 'SRR15431154'...
+2026-05-25T04:27:32 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T04:27:33 prefetch.3.4.1: 1) Downloading 'SRR15431154'...
+2026-05-25T04:27:33 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T04:27:33 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T18:05:14 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T18:05:20 prefetch.3.4.1:  'SRR15431154' is valid: 3131682368 bytes were streamed from 3131667003
+2026-05-25T18:05:20 prefetch.3.4.1: 1) 'SRR15431154' was downloaded successfully
+2026-05-25T18:05:20 prefetch.3.4.1: 1) Resolving 'SRR15431154's dependencies...
+2026-05-25T18:05:20 prefetch.3.4.1: 'SRR15431154' has 0 unresolved dependencies
+2026-05-25T18:05:20 vdb-validate.3.4.1 info: Database 'SRR15431154.sra' metadata: md5 ok
+2026-05-25T18:05:20 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T18:05:20 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T18:05:23 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-25T18:05:27 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T18:05:27 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T18:05:27 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR15431154/SRR15431154.sra' contains only unaligned reads
+2026-05-25T18:05:27 vdb-validate.3.4.1 info: Database 'SRR15431154.sra' is consistent
+[02:05:27] SRR15431154: extracting
+spots read      : 24,419,114
+reads read      : 48,838,228
+reads written   : 48,838,228
+[02:09:13] SRR15431154: DONE
+[02:09:13] SRR15431155: prefetch START
+2026-05-25T18:09:13 prefetch.3.4.1: 1) Resolving 'SRR15431155'...
+2026-05-25T18:09:15 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T18:09:16 prefetch.3.4.1: 1) Downloading 'SRR15431155'...
+2026-05-25T18:09:16 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T18:09:16 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T18:13:32 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T18:13:38 prefetch.3.4.1:  'SRR15431155' is valid: 3056837333 bytes were streamed from 3056828987
+2026-05-25T18:13:38 prefetch.3.4.1: 1) 'SRR15431155' was downloaded successfully
+2026-05-25T18:13:38 prefetch.3.4.1: 1) Resolving 'SRR15431155's dependencies...
+2026-05-25T18:13:38 prefetch.3.4.1: 'SRR15431155' has 0 unresolved dependencies
+2026-05-25T18:13:38 vdb-validate.3.4.1 info: Database 'SRR15431155.sra' metadata: md5 ok
+2026-05-25T18:13:38 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T18:13:38 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T18:13:41 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-25T18:13:44 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T18:13:44 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T18:13:45 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR15431155/SRR15431155.sra' contains only unaligned reads
+2026-05-25T18:13:45 vdb-validate.3.4.1 info: Database 'SRR15431155.sra' is consistent
+[02:13:45] SRR15431155: extracting
+spots read      : 23,738,049
+reads read      : 47,476,098
+reads written   : 47,476,098
+[02:17:25] SRR15431155: DONE
+[02:17:25] SRR15431156: prefetch START
+2026-05-25T18:17:25 prefetch.3.4.1: 1) Resolving 'SRR15431156'...
+2026-05-25T18:17:27 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T18:17:28 prefetch.3.4.1: 1) Downloading 'SRR15431156'...
+2026-05-25T18:17:28 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T18:17:28 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T18:21:58 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T18:22:04 prefetch.3.4.1:  'SRR15431156' is valid: 2674318473 bytes were streamed from 2674304571
+2026-05-25T18:22:04 prefetch.3.4.1: 1) 'SRR15431156' was downloaded successfully
+2026-05-25T18:22:04 prefetch.3.4.1: 1) Resolving 'SRR15431156's dependencies...
+2026-05-25T18:22:04 prefetch.3.4.1: 'SRR15431156' has 0 unresolved dependencies
+2026-05-25T18:22:04 vdb-validate.3.4.1 info: Database 'SRR15431156.sra' metadata: md5 ok
+2026-05-25T18:22:04 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T18:22:04 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T18:22:06 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-05-25T18:22:10 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T18:22:10 vdb-validate.3.4.1 info: Database '/home/umar/sheep_prolificacy_project/sra_cache/SRR15431156/SRR15431156.sra' contains only unaligned reads
+2026-05-25T18:22:10 vdb-validate.3.4.1 info: Database 'SRR15431156.sra' is consistent
+[02:22:10] SRR15431156: extracting
+spots read      : 21,954,874
+reads read      : 43,909,748
+reads written   : 43,909,748
+[02:25:29] SRR15431156: DONE
+[02:25:29] SRR32413157: prefetch START
+2026-05-25T18:25:29 prefetch.3.4.1: 1) Resolving 'SRR32413157'...
+2026-05-25T18:25:31 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T18:25:32 prefetch.3.4.1: 1) Downloading 'SRR32413157'...
+2026-05-25T18:25:32 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T18:25:32 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T18:32:46 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T18:32:56 prefetch.3.4.1:  'SRR32413157' is valid: 4931687918 bytes were streamed from 4931679447
+2026-05-25T18:32:56 prefetch.3.4.1: 1) 'SRR32413157' was downloaded successfully
+2026-05-25T18:32:56 prefetch.3.4.1: 1) Resolving 'SRR32413157's dependencies...
+2026-05-25T18:32:56 prefetch.3.4.1: 'SRR32413157' has 0 unresolved dependencies
+2026-05-25T18:32:56 vdb-validate.3.4.1 info: Database 'SRR32413157.sra' metadata: md5 ok
+2026-05-25T18:32:56 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T18:32:56 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T18:32:56 vdb-validate.3.4.1 info: Column 'NAME_FMT': md5 ok
+2026-05-25T18:32:58 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-05-25T18:33:06 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T18:33:06 vdb-validate.3.4.1 info: Column 'READ_LEN': md5 ok
+2026-05-25T18:33:06 vdb-validate.3.4.1 info: Column 'READ_START': md5 ok
+2026-05-25T18:33:06 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T18:33:06 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-05-25T18:33:06 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-05-25T18:33:06 vdb-validate.3.4.1 info: Database 'SRR32413157.sra' is consistent
+[02:33:06] SRR32413157: extracting
+spots read      : 54,511,792
+reads read      : 109,023,584
+reads written   : 109,023,584
+[02:39:58] SRR32413157: DONE
+[02:39:58] SRR32413158: prefetch START
+2026-05-25T18:39:58 prefetch.3.4.1: 1) Resolving 'SRR32413158'...
+2026-05-25T18:40:00 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T18:40:05 prefetch.3.4.1: 1) Downloading 'SRR32413158'...
+2026-05-25T18:40:05 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T18:40:05 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T18:48:03 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T18:48:13 prefetch.3.4.1:  'SRR32413158' is valid: 5167483835 bytes were streamed from 5167475541
+2026-05-25T18:48:13 prefetch.3.4.1: 1) 'SRR32413158' was downloaded successfully
+2026-05-25T18:48:13 prefetch.3.4.1: 1) Resolving 'SRR32413158's dependencies...
+2026-05-25T18:48:13 prefetch.3.4.1: 'SRR32413158' has 0 unresolved dependencies
+2026-05-25T18:48:13 vdb-validate.3.4.1 info: Database 'SRR32413158.sra' metadata: md5 ok
+2026-05-25T18:48:13 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T18:48:13 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T18:48:13 vdb-validate.3.4.1 info: Column 'NAME_FMT': md5 ok
+2026-05-25T18:48:15 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-05-25T18:48:24 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T18:48:24 vdb-validate.3.4.1 info: Column 'READ_LEN': md5 ok
+2026-05-25T18:48:24 vdb-validate.3.4.1 info: Column 'READ_START': md5 ok
+2026-05-25T18:48:24 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T18:48:24 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-05-25T18:48:24 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-05-25T18:48:24 vdb-validate.3.4.1 info: Database 'SRR32413158.sra' is consistent
+[02:48:24] SRR32413158: extracting
+spots read      : 56,729,728
+reads read      : 113,459,456
+reads written   : 113,459,456
+[02:55:17] SRR32413158: DONE
+[02:55:17] SRR32413159: prefetch START
+2026-05-25T18:55:17 prefetch.3.4.1: 1) Resolving 'SRR32413159'...
+2026-05-25T18:55:19 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T18:55:21 prefetch.3.4.1: 1) Downloading 'SRR32413159'...
+2026-05-25T18:55:21 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T18:55:21 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T19:03:10 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T19:03:20 prefetch.3.4.1:  'SRR32413159' is valid: 5170114808 bytes were streamed from 5170102832
+2026-05-25T19:03:20 prefetch.3.4.1: 1) 'SRR32413159' was downloaded successfully
+2026-05-25T19:03:20 prefetch.3.4.1: 1) Resolving 'SRR32413159's dependencies...
+2026-05-25T19:03:20 prefetch.3.4.1: 'SRR32413159' has 0 unresolved dependencies
+2026-05-25T19:03:20 vdb-validate.3.4.1 info: Database 'SRR32413159.sra' metadata: md5 ok
+2026-05-25T19:03:20 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T19:03:20 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T19:03:20 vdb-validate.3.4.1 info: Column 'NAME_FMT': md5 ok
+2026-05-25T19:03:22 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-05-25T19:03:31 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T19:03:31 vdb-validate.3.4.1 info: Column 'READ_LEN': md5 ok
+2026-05-25T19:03:31 vdb-validate.3.4.1 info: Column 'READ_START': md5 ok
+2026-05-25T19:03:31 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T19:03:31 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-05-25T19:03:31 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-05-25T19:03:31 vdb-validate.3.4.1 info: Database 'SRR32413159.sra' is consistent
+[03:03:31] SRR32413159: extracting
+spots read      : 57,646,787
+reads read      : 115,293,574
+reads written   : 115,293,574
+[03:10:44] SRR32413159: DONE
+[03:14:16] SRR32413160: already present and intact, skipping
+[03:17:51] SRR32413161: already present and intact, skipping
+[03:17:51] SRR32413162: prefetch START
+2026-05-25T19:17:51 prefetch.3.4.1: 1) Resolving 'SRR32413162'...
+2026-05-25T19:17:53 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T19:17:54 prefetch.3.4.1: 1) Downloading 'SRR32413162'...
+2026-05-25T19:17:54 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T19:17:54 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T19:25:47 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T19:25:56 prefetch.3.4.1:  'SRR32413162' is valid: 5005034856 bytes were streamed from 5005026519
+2026-05-25T19:25:56 prefetch.3.4.1: 1) 'SRR32413162' was downloaded successfully
+2026-05-25T19:25:56 prefetch.3.4.1: 1) Resolving 'SRR32413162's dependencies...
+2026-05-25T19:25:56 prefetch.3.4.1: 'SRR32413162' has 0 unresolved dependencies
+2026-05-25T19:25:56 vdb-validate.3.4.1 info: Database 'SRR32413162.sra' metadata: md5 ok
+2026-05-25T19:25:56 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T19:25:56 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T19:25:56 vdb-validate.3.4.1 info: Column 'NAME_FMT': md5 ok
+2026-05-25T19:25:58 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-05-25T19:26:07 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T19:26:07 vdb-validate.3.4.1 info: Column 'READ_LEN': md5 ok
+2026-05-25T19:26:07 vdb-validate.3.4.1 info: Column 'READ_START': md5 ok
+2026-05-25T19:26:07 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T19:26:07 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-05-25T19:26:07 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-05-25T19:26:07 vdb-validate.3.4.1 info: Database 'SRR32413162.sra' is consistent
+[03:26:07] SRR32413162: extracting
+spots read      : 55,715,053
+reads read      : 111,430,106
+reads written   : 111,430,106
+[03:32:56] SRR32413162: DONE
+[03:32:56] SRR32413163: prefetch START
+2026-05-25T19:32:56 prefetch.3.4.1: 1) Resolving 'SRR32413163'...
+2026-05-25T19:32:58 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T19:32:59 prefetch.3.4.1: 1) Downloading 'SRR32413163'...
+2026-05-25T19:32:59 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T19:32:59 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T19:41:21 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T19:41:31 prefetch.3.4.1:  'SRR32413163' is valid: 5091652438 bytes were streamed from 5091644611
+2026-05-25T19:41:31 prefetch.3.4.1: 1) 'SRR32413163' was downloaded successfully
+2026-05-25T19:41:31 prefetch.3.4.1: 1) Resolving 'SRR32413163's dependencies...
+2026-05-25T19:41:31 prefetch.3.4.1: 'SRR32413163' has 0 unresolved dependencies
+2026-05-25T19:41:31 vdb-validate.3.4.1 info: Database 'SRR32413163.sra' metadata: md5 ok
+2026-05-25T19:41:31 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T19:41:31 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T19:41:31 vdb-validate.3.4.1 info: Column 'NAME_FMT': md5 ok
+2026-05-25T19:41:33 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-05-25T19:41:41 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T19:41:41 vdb-validate.3.4.1 info: Column 'READ_LEN': md5 ok
+2026-05-25T19:41:41 vdb-validate.3.4.1 info: Column 'READ_START': md5 ok
+2026-05-25T19:41:41 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T19:41:41 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-05-25T19:41:42 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-05-25T19:41:42 vdb-validate.3.4.1 info: Database 'SRR32413163.sra' is consistent
+[03:41:42] SRR32413163: extracting
+spots read      : 57,751,857
+reads read      : 115,503,714
+reads written   : 115,503,714
+[03:48:51] SRR32413163: DONE
+[03:48:51] SRR32413168: prefetch START
+2026-05-25T19:48:51 prefetch.3.4.1: 1) Resolving 'SRR32413168'...
+2026-05-25T19:48:54 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T19:48:55 prefetch.3.4.1: 1) Downloading 'SRR32413168'...
+2026-05-25T19:48:55 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T19:48:55 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T19:56:20 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T19:56:29 prefetch.3.4.1:  'SRR32413168' is valid: 4933318489 bytes were streamed from 4933308949
+2026-05-25T19:56:29 prefetch.3.4.1: 1) 'SRR32413168' was downloaded successfully
+2026-05-25T19:56:29 prefetch.3.4.1: 1) Resolving 'SRR32413168's dependencies...
+2026-05-25T19:56:29 prefetch.3.4.1: 'SRR32413168' has 0 unresolved dependencies
+2026-05-25T19:56:29 vdb-validate.3.4.1 info: Database 'SRR32413168.sra' metadata: md5 ok
+2026-05-25T19:56:29 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T19:56:29 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T19:56:29 vdb-validate.3.4.1 info: Column 'NAME_FMT': md5 ok
+2026-05-25T19:56:30 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-05-25T19:56:39 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T19:56:39 vdb-validate.3.4.1 info: Column 'READ_LEN': md5 ok
+2026-05-25T19:56:39 vdb-validate.3.4.1 info: Column 'READ_START': md5 ok
+2026-05-25T19:56:39 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T19:56:39 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-05-25T19:56:39 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-05-25T19:56:39 vdb-validate.3.4.1 info: Database 'SRR32413168.sra' is consistent
+[03:56:39] SRR32413168: extracting
+spots read      : 55,010,326
+reads read      : 110,020,652
+reads written   : 110,020,652
+[04:03:19] SRR32413168: DONE
+[04:03:19] SRR32413177: prefetch START
+2026-05-25T20:03:19 prefetch.3.4.1: 1) Resolving 'SRR32413177'...
+2026-05-25T20:03:21 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T20:03:22 prefetch.3.4.1: 1) Downloading 'SRR32413177'...
+2026-05-25T20:03:22 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T20:03:22 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T20:13:30 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T20:13:41 prefetch.3.4.1:  'SRR32413177' is valid: 5988468824 bytes were streamed from 5988464627
+2026-05-25T20:13:41 prefetch.3.4.1: 1) 'SRR32413177' was downloaded successfully
+2026-05-25T20:13:41 prefetch.3.4.1: 1) Resolving 'SRR32413177's dependencies...
+2026-05-25T20:13:41 prefetch.3.4.1: 'SRR32413177' has 0 unresolved dependencies
+2026-05-25T20:13:41 vdb-validate.3.4.1 info: Database 'SRR32413177.sra' metadata: md5 ok
+2026-05-25T20:13:41 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T20:13:41 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T20:13:41 vdb-validate.3.4.1 info: Column 'NAME_FMT': md5 ok
+2026-05-25T20:13:44 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-05-25T20:13:54 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T20:13:54 vdb-validate.3.4.1 info: Column 'READ_LEN': md5 ok
+2026-05-25T20:13:54 vdb-validate.3.4.1 info: Column 'READ_START': md5 ok
+2026-05-25T20:13:54 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T20:13:54 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-05-25T20:13:54 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-05-25T20:13:54 vdb-validate.3.4.1 info: Database 'SRR32413177.sra' is consistent
+[04:13:54] SRR32413177: extracting
+spots read      : 66,300,012
+reads read      : 132,600,024
+reads written   : 132,600,024
+[04:22:01] SRR32413177: DONE
+[04:22:01] SRR32413178: prefetch START
+2026-05-25T20:22:01 prefetch.3.4.1: 1) Resolving 'SRR32413178'...
+2026-05-25T20:22:03 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T20:22:05 prefetch.3.4.1: 1) Downloading 'SRR32413178'...
+2026-05-25T20:22:05 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T20:22:05 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T23:02:48 prefetch.3.4.1 int: error unknown while reading file within network system module - Failed to stream 'SRR32413178': reading as file...
+2026-05-25T23:37:56 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T23:38:04 prefetch.3.4.1:  'SRR32413178' is valid: 5019987696 bytes were loaded from 77658307
+2026-05-25T23:38:04 prefetch.3.4.1: 1) 'SRR32413178' was downloaded successfully
+2026-05-25T23:38:04 prefetch.3.4.1: 1) Resolving 'SRR32413178's dependencies...
+2026-05-25T23:38:04 prefetch.3.4.1: 'SRR32413178' has 0 unresolved dependencies
+2026-05-25T23:38:04 vdb-validate.3.4.1 info: Database 'SRR32413178.sra' metadata: md5 ok
+2026-05-25T23:38:04 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T23:38:04 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T23:38:04 vdb-validate.3.4.1 info: Column 'NAME_FMT': md5 ok
+2026-05-25T23:38:06 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-05-25T23:38:15 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T23:38:15 vdb-validate.3.4.1 info: Column 'READ_LEN': md5 ok
+2026-05-25T23:38:15 vdb-validate.3.4.1 info: Column 'READ_START': md5 ok
+2026-05-25T23:38:15 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T23:38:15 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-05-25T23:38:15 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-05-25T23:38:15 vdb-validate.3.4.1 info: Database 'SRR32413178.sra' is consistent
+[07:38:15] SRR32413178: extracting
+spots read      : 55,652,920
+reads read      : 111,305,840
+reads written   : 111,305,840
+[07:45:05] SRR32413178: DONE
+[07:45:05] SRR32413179: prefetch START
+2026-05-25T23:45:05 prefetch.3.4.1: 1) Resolving 'SRR32413179'...
+2026-05-25T23:45:08 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T23:45:09 prefetch.3.4.1: 1) Downloading 'SRR32413179'...
+2026-05-25T23:45:09 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T23:45:09 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-25T23:52:19 prefetch.3.4.1:  HTTPS download succeed
+2026-05-25T23:52:29 prefetch.3.4.1:  'SRR32413179' is valid: 5015130440 bytes were streamed from 5015129472
+2026-05-25T23:52:29 prefetch.3.4.1: 1) 'SRR32413179' was downloaded successfully
+2026-05-25T23:52:29 prefetch.3.4.1: 1) Resolving 'SRR32413179's dependencies...
+2026-05-25T23:52:29 prefetch.3.4.1: 'SRR32413179' has 0 unresolved dependencies
+2026-05-25T23:52:29 vdb-validate.3.4.1 info: Database 'SRR32413179.sra' metadata: md5 ok
+2026-05-25T23:52:29 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-25T23:52:29 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-25T23:52:29 vdb-validate.3.4.1 info: Column 'NAME_FMT': md5 ok
+2026-05-25T23:52:31 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-05-25T23:52:39 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-25T23:52:39 vdb-validate.3.4.1 info: Column 'READ_LEN': md5 ok
+2026-05-25T23:52:39 vdb-validate.3.4.1 info: Column 'READ_START': md5 ok
+2026-05-25T23:52:39 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-25T23:52:39 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-05-25T23:52:40 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-05-25T23:52:40 vdb-validate.3.4.1 info: Database 'SRR32413179.sra' is consistent
+[07:52:40] SRR32413179: extracting
+spots read      : 56,231,640
+reads read      : 112,463,280
+reads written   : 112,463,280
+[07:59:41] SRR32413179: DONE
+[07:59:41] SRR32413180: prefetch START
+2026-05-25T23:59:41 prefetch.3.4.1: 1) Resolving 'SRR32413180'...
+2026-05-25T23:59:43 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-05-25T23:59:44 prefetch.3.4.1: 1) Downloading 'SRR32413180'...
+2026-05-25T23:59:44 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-05-25T23:59:44 prefetch.3.4.1:  Downloading via HTTPS...
+2026-05-26T00:06:18 prefetch.3.4.1:  HTTPS download succeed
+2026-05-26T00:06:27 prefetch.3.4.1:  'SRR32413180' is valid: 4927603771 bytes were streamed from 4927603221
+2026-05-26T00:06:27 prefetch.3.4.1: 1) 'SRR32413180' was downloaded successfully
+2026-05-26T00:06:27 prefetch.3.4.1: 1) Resolving 'SRR32413180's dependencies...
+2026-05-26T00:06:27 prefetch.3.4.1: 'SRR32413180' has 0 unresolved dependencies
+2026-05-26T00:06:27 vdb-validate.3.4.1 info: Database 'SRR32413180.sra' metadata: md5 ok
+2026-05-26T00:06:27 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-05-26T00:06:27 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-05-26T00:06:27 vdb-validate.3.4.1 info: Column 'NAME_FMT': md5 ok
+2026-05-26T00:06:29 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-05-26T00:06:38 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-05-26T00:06:38 vdb-validate.3.4.1 info: Column 'READ_LEN': md5 ok
+2026-05-26T00:06:38 vdb-validate.3.4.1 info: Column 'READ_START': md5 ok
+2026-05-26T00:06:38 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-05-26T00:06:38 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-05-26T00:06:38 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-05-26T00:06:38 vdb-validate.3.4.1 info: Database 'SRR32413180.sra' is consistent
+[08:06:38] SRR32413180: extracting
+spots read      : 55,147,707
+reads read      : 110,295,414
+reads written   : 110,295,414
+[08:13:15] SRR32413180: DONE

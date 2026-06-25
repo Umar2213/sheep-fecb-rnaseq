@@ -1,0 +1,52 @@
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+GGGCGATCTGGTTGCGACATCTGTCACCCCATTGATCGCCAGGGTTGATTCGGCTGATCT
+
+Read1 before filtering:
+total reads: 57646787
+total bases: 8627418365
+Q20 bases: 8459080950(98.0488%)
+Q30 bases: 8142972755(94.3848%)
+Q40 bases: 8142972755(94.3848%)
+
+Read2 before filtering:
+total reads: 57646787
+total bases: 8629914970
+Q20 bases: 8418689070(97.5524%)
+Q30 bases: 8092102870(93.768%)
+Q40 bases: 8092102870(93.768%)
+
+Read1 after filtering:
+total reads: 56347874
+total bases: 8433109597
+Q20 bases: 8294417999(98.3554%)
+Q30 bases: 8006299955(94.9389%)
+Q40 bases: 8006299955(94.9389%)
+
+Read2 after filtering:
+total reads: 56347874
+total bases: 8435130481
+Q20 bases: 8290753042(98.2884%)
+Q30 bases: 8008830921(94.9461%)
+Q40 bases: 8008830921(94.9461%)
+
+Filtering result:
+reads passed filter: 112695748
+reads failed due to low quality: 1891674
+reads failed due to too many N: 29220
+reads failed due to too short: 676932
+reads failed due to adapter dimer: 0
+reads with adapter trimmed: 403825
+bases trimmed due to adapters: 33238332
+
+Duplication rate: 23.9478%
+
+Insert size peak (evaluated by paired-end reads): 262
+
+JSON report: /home/umar/sheep_prolificacy_project/02_qc/SRR32413159.fastp.json
+HTML report: /home/umar/sheep_prolificacy_project/02_qc/SRR32413159.fastp.html
+
+fastp -i /home/umar/sheep_prolificacy_project/01_raw_data/DS5_PRJNA1226111/fastq/SRR32413159_1.fastq.gz -I /home/umar/sheep_prolificacy_project/01_raw_data/DS5_PRJNA1226111/fastq/SRR32413159_2.fastq.gz -o /home/umar/sheep_prolificacy_project/03_trimmed/SRR32413159_1.trimmed.fastq.gz -O /home/umar/sheep_prolificacy_project/03_trimmed/SRR32413159_2.trimmed.fastq.gz -j /home/umar/sheep_prolificacy_project/02_qc/SRR32413159.fastp.json -h /home/umar/sheep_prolificacy_project/02_qc/SRR32413159.fastp.html --thread 8 --detect_adapter_for_pe --qualified_quality_phred 20 --length_required 36 
+fastp v1.3.3, time used: 212 seconds

@@ -1,0 +1,17 @@
+nohup: ignoring input
+	STAR --runMode genomeGenerate --genomeDir /home/umar/sheep_prolificacy_project/reference/STAR_index --genomeFastaFiles /home/umar/sheep_prolificacy_project/reference/GCF_016772045.2_ARS-UI_Ramb_v3.0_genomic.fna --sjdbGTFfile /home/umar/sheep_prolificacy_project/reference/GCF_016772045.2_ARS-UI_Ramb_v3.0_genomic.gtf --runThreadN 32 --genomeSAindexNbases 14
+	STAR version: 2.7.10b   compiled: 2022-11-01T09:53:26-04:00 :/home/dobin/data/STAR/STARcode/STAR.master/source
+May 21 15:53:20 ..... started STAR run
+May 21 15:53:20 ... starting to generate Genome files
+May 21 15:53:49 ..... processing annotations GTF
+May 21 15:54:01 ... starting to sort Suffix Array. This may take a long time...
+May 21 15:54:14 ... sorting Suffix Array chunks and saving them to disk...
+May 21 15:59:01 ... loading chunks from disk, packing SA...
+May 21 16:00:16 ... finished generating suffix array
+May 21 16:00:16 ... generating Suffix Array index
+May 21 16:04:19 ... completed Suffix Array index
+May 21 16:04:20 ..... inserting junctions into the genome indices
+May 21 16:06:03 ... writing Genome to disk ...
+May 21 16:06:07 ... writing Suffix Array to disk ...
+May 21 16:06:31 ... writing SAindex to disk
+May 21 16:06:34 ..... finished successfully

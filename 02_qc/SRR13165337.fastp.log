@@ -1,0 +1,54 @@
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 46320485
+total bases: 6948072750
+Q20 bases: 6839933610(98.4436%)
+Q30 bases: 6625135477(95.3521%)
+Q40 bases: 5629189891(81.018%)
+
+Read2 before filtering:
+total reads: 46320485
+total bases: 6948072750
+Q20 bases: 6696581883(96.3804%)
+Q30 bases: 6361711540(91.5608%)
+Q40 bases: 5159917271(74.264%)
+
+Read1 after filtering:
+total reads: 45607816
+total bases: 6827611741
+Q20 bases: 6735220452(98.6468%)
+Q30 bases: 6540880161(95.8004%)
+Q40 bases: 5583819549(81.7829%)
+
+Read2 after filtering:
+total reads: 45607816
+total bases: 6827432619
+Q20 bases: 6629300983(97.098%)
+Q30 bases: 6321371727(92.5878%)
+Q40 bases: 5142651082(75.3234%)
+
+Filtering result:
+reads passed filter: 91215632
+reads failed due to low quality: 1375944
+reads failed due to too many N: 41956
+reads failed due to too short: 6848
+reads failed due to adapter dimer: 590
+reads with adapter trimmed: 1357034
+bases trimmed due to adapters: 28226594
+
+Duplication rate: 24.8365%
+
+Insert size peak (evaluated by paired-end reads): 256
+
+JSON report: /home/umar/sheep_prolificacy_project/02_qc/SRR13165337.fastp.json
+HTML report: /home/umar/sheep_prolificacy_project/02_qc/SRR13165337.fastp.html
+
+fastp -i /home/umar/sheep_prolificacy_project/01_raw_data/DS3_PRJNA658731/fastq/SRR13165337_1.fastq.gz -I /home/umar/sheep_prolificacy_project/01_raw_data/DS3_PRJNA658731/fastq/SRR13165337_2.fastq.gz -o /home/umar/sheep_prolificacy_project/03_trimmed/SRR13165337_1.trimmed.fastq.gz -O /home/umar/sheep_prolificacy_project/03_trimmed/SRR13165337_2.trimmed.fastq.gz -j /home/umar/sheep_prolificacy_project/02_qc/SRR13165337.fastp.json -h /home/umar/sheep_prolificacy_project/02_qc/SRR13165337.fastp.html --thread 8 --detect_adapter_for_pe --qualified_quality_phred 20 --length_required 36 
+fastp v1.3.3, time used: 171 seconds

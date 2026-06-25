@@ -1,0 +1,54 @@
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 62574049
+total bases: 9386107350
+Q20 bases: 9183474862(97.8411%)
+Q30 bases: 8816928824(93.9359%)
+Q40 bases: 7202550901(76.7363%)
+
+Read2 before filtering:
+total reads: 62574049
+total bases: 9386107350
+Q20 bases: 8945216844(95.3027%)
+Q30 bases: 8331881769(88.7682%)
+Q40 bases: 6328995854(67.4294%)
+
+Read1 after filtering:
+total reads: 61543765
+total bases: 9218221358
+Q20 bases: 9041400422(98.0818%)
+Q30 bases: 8701510270(94.3947%)
+Q40 bases: 7137015617(77.4229%)
+
+Read2 after filtering:
+total reads: 61543765
+total bases: 9218221358
+Q20 bases: 8855247242(96.0624%)
+Q30 bases: 8281445576(89.8378%)
+Q40 bases: 6309853486(68.4498%)
+
+Filtering result:
+reads passed filter: 123087530
+reads failed due to low quality: 2011640
+reads failed due to too many N: 48928
+reads failed due to too short: 0
+reads failed due to adapter dimer: 0
+reads with adapter trimmed: 920556
+bases trimmed due to adapters: 26708992
+reads corrected by overlap analysis: 403996
+bases corrected by overlap analysis: 890693
+
+Duplication rate: 16.7433%
+
+Insert size peak (evaluated by paired-end reads): 269
+
+JSON report: /home/umar/sheep_prolificacy_project/02_qc/SRR12904969_fastp.json
+HTML report: /home/umar/sheep_prolificacy_project/02_qc/SRR12904969_fastp.html
+
+fastp -i /home/umar/sheep_prolificacy_project/01_raw_data/DS2_PRJNA672275/fastq/SRR12904969_1.fastq.gz -I /home/umar/sheep_prolificacy_project/01_raw_data/DS2_PRJNA672275/fastq/SRR12904969_2.fastq.gz -o /home/umar/sheep_prolificacy_project/03_trimmed/SRR12904969_1.trimmed.fastq.gz -O /home/umar/sheep_prolificacy_project/03_trimmed/SRR12904969_2.trimmed.fastq.gz --json /home/umar/sheep_prolificacy_project/02_qc/SRR12904969_fastp.json --html /home/umar/sheep_prolificacy_project/02_qc/SRR12904969_fastp.html --thread 8 --detect_adapter_for_pe --correction 
+fastp v1.3.3, time used: 167 seconds

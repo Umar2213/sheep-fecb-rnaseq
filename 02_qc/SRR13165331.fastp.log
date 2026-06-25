@@ -1,0 +1,54 @@
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 47165221
+total bases: 7074783150
+Q20 bases: 6942746256(98.1337%)
+Q30 bases: 6707730475(94.8118%)
+Q40 bases: 5628902691(79.5629%)
+
+Read2 before filtering:
+total reads: 47165221
+total bases: 7074783150
+Q20 bases: 6798301888(96.092%)
+Q30 bases: 6437854415(90.9972%)
+Q40 bases: 5113810200(72.2822%)
+
+Read1 after filtering:
+total reads: 46522618
+total bases: 6941731483
+Q20 bases: 6827174761(98.3497%)
+Q30 bases: 6611616527(95.2445%)
+Q40 bases: 5570781293(80.2506%)
+
+Read2 after filtering:
+total reads: 46522618
+total bases: 6941626764
+Q20 bases: 6713824977(96.7183%)
+Q30 bases: 6379448560(91.9013%)
+Q40 bases: 5082727888(73.221%)
+
+Filtering result:
+reads passed filter: 93045236
+reads failed due to low quality: 1223738
+reads failed due to too many N: 49884
+reads failed due to too short: 10972
+reads failed due to adapter dimer: 612
+reads with adapter trimmed: 3432108
+bases trimmed due to adapters: 74911582
+
+Duplication rate: 21.088%
+
+Insert size peak (evaluated by paired-end reads): 258
+
+JSON report: /home/umar/sheep_prolificacy_project/02_qc/SRR13165331.fastp.json
+HTML report: /home/umar/sheep_prolificacy_project/02_qc/SRR13165331.fastp.html
+
+fastp -i /home/umar/sheep_prolificacy_project/01_raw_data/DS3_PRJNA658731/fastq/SRR13165331_1.fastq.gz -I /home/umar/sheep_prolificacy_project/01_raw_data/DS3_PRJNA658731/fastq/SRR13165331_2.fastq.gz -o /home/umar/sheep_prolificacy_project/03_trimmed/SRR13165331_1.trimmed.fastq.gz -O /home/umar/sheep_prolificacy_project/03_trimmed/SRR13165331_2.trimmed.fastq.gz -j /home/umar/sheep_prolificacy_project/02_qc/SRR13165331.fastp.json -h /home/umar/sheep_prolificacy_project/02_qc/SRR13165331.fastp.html --thread 8 --detect_adapter_for_pe --qualified_quality_phred 20 --length_required 36 
+fastp v1.3.3, time used: 163 seconds

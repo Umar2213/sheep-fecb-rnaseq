@@ -1,0 +1,52 @@
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+GGGCGATCTGGTTGCGACATCTGTCACCCCATTGATCGCCAGGGTTGATTCGGCTGATCT
+
+Read1 before filtering:
+total reads: 55010326
+total bases: 8224714357
+Q20 bases: 8058487452(97.9789%)
+Q30 bases: 7763590304(94.3934%)
+Q40 bases: 7763590304(94.3934%)
+
+Read2 before filtering:
+total reads: 55010326
+total bases: 8227567647
+Q20 bases: 8007641320(97.327%)
+Q30 bases: 7698484355(93.5694%)
+Q40 bases: 7698484355(93.5694%)
+
+Read1 after filtering:
+total reads: 53383246
+total bases: 7981470267
+Q20 bases: 7850516128(98.3593%)
+Q30 bases: 7587895400(95.0689%)
+Q40 bases: 7587895400(95.0689%)
+
+Read2 after filtering:
+total reads: 53383246
+total bases: 7983600769
+Q20 bases: 7832523433(98.1077%)
+Q30 bases: 7569032948(94.8073%)
+Q40 bases: 7569032948(94.8073%)
+
+Filtering result:
+reads passed filter: 106766492
+reads failed due to low quality: 1998384
+reads failed due to too many N: 26596
+reads failed due to too short: 1229180
+reads failed due to adapter dimer: 0
+reads with adapter trimmed: 675942
+bases trimmed due to adapters: 62246635
+
+Duplication rate: 24.5385%
+
+Insert size peak (evaluated by paired-end reads): 262
+
+JSON report: /home/umar/sheep_prolificacy_project/02_qc/SRR32413168.fastp.json
+HTML report: /home/umar/sheep_prolificacy_project/02_qc/SRR32413168.fastp.html
+
+fastp -i /home/umar/sheep_prolificacy_project/01_raw_data/DS5_PRJNA1226111/fastq/SRR32413168_1.fastq.gz -I /home/umar/sheep_prolificacy_project/01_raw_data/DS5_PRJNA1226111/fastq/SRR32413168_2.fastq.gz -o /home/umar/sheep_prolificacy_project/03_trimmed/SRR32413168_1.trimmed.fastq.gz -O /home/umar/sheep_prolificacy_project/03_trimmed/SRR32413168_2.trimmed.fastq.gz -j /home/umar/sheep_prolificacy_project/02_qc/SRR32413168.fastp.json -h /home/umar/sheep_prolificacy_project/02_qc/SRR32413168.fastp.html --thread 8 --detect_adapter_for_pe --qualified_quality_phred 20 --length_required 36 
+fastp v1.3.3, time used: 198 seconds

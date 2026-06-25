@@ -1,0 +1,54 @@
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 51139727
+total bases: 7670959050
+Q20 bases: 7541876571(98.3173%)
+Q30 bases: 7302601029(95.198%)
+Q40 bases: 6155597556(80.2455%)
+
+Read2 before filtering:
+total reads: 51139727
+total bases: 7670959050
+Q20 bases: 7388131324(96.313%)
+Q30 bases: 7002957941(91.2918%)
+Q40 bases: 5541496056(72.2399%)
+
+Read1 after filtering:
+total reads: 50553585
+total bases: 7563756323
+Q20 bases: 7449892017(98.4946%)
+Q30 bases: 7227295744(95.5517%)
+Q40 bases: 6112182191(80.8088%)
+
+Read2 after filtering:
+total reads: 50553585
+total bases: 7563396944
+Q20 bases: 7324217348(96.8377%)
+Q30 bases: 6962139642(92.0504%)
+Q40 bases: 5522851361(73.0208%)
+
+Filtering result:
+reads passed filter: 101107170
+reads failed due to low quality: 1102922
+reads failed due to too many N: 58036
+reads failed due to too short: 10702
+reads failed due to adapter dimer: 624
+reads with adapter trimmed: 1946136
+bases trimmed due to adapters: 40257161
+
+Duplication rate: 28.6615%
+
+Insert size peak (evaluated by paired-end reads): 258
+
+JSON report: /home/umar/sheep_prolificacy_project/02_qc/SRR13165332.fastp.json
+HTML report: /home/umar/sheep_prolificacy_project/02_qc/SRR13165332.fastp.html
+
+fastp -i /home/umar/sheep_prolificacy_project/01_raw_data/DS3_PRJNA658731/fastq/SRR13165332_1.fastq.gz -I /home/umar/sheep_prolificacy_project/01_raw_data/DS3_PRJNA658731/fastq/SRR13165332_2.fastq.gz -o /home/umar/sheep_prolificacy_project/03_trimmed/SRR13165332_1.trimmed.fastq.gz -O /home/umar/sheep_prolificacy_project/03_trimmed/SRR13165332_2.trimmed.fastq.gz -j /home/umar/sheep_prolificacy_project/02_qc/SRR13165332.fastp.json -h /home/umar/sheep_prolificacy_project/02_qc/SRR13165332.fastp.html --thread 8 --detect_adapter_for_pe --qualified_quality_phred 20 --length_required 36 
+fastp v1.3.3, time used: 192 seconds

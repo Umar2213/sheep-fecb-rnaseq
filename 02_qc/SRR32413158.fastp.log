@@ -1,0 +1,52 @@
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 56729728
+total bases: 8480803895
+Q20 bases: 8286485543(97.7087%)
+Q30 bases: 7941905359(93.6457%)
+Q40 bases: 7941905359(93.6457%)
+
+Read2 before filtering:
+total reads: 56729728
+total bases: 8484367940
+Q20 bases: 8245888977(97.1892%)
+Q30 bases: 7887777890(92.9684%)
+Q40 bases: 7887777890(92.9684%)
+
+Read1 after filtering:
+total reads: 55580435
+total bases: 8309290848
+Q20 bases: 8154784749(98.1406%)
+Q30 bases: 7843692687(94.3967%)
+Q40 bases: 7843692687(94.3967%)
+
+Read2 after filtering:
+total reads: 55580435
+total bases: 8312560158
+Q20 bases: 8148029671(98.0207%)
+Q30 bases: 7840644784(94.3229%)
+Q40 bases: 7840644784(94.3229%)
+
+Filtering result:
+reads passed filter: 111160870
+reads failed due to low quality: 2279106
+reads failed due to too many N: 19422
+reads failed due to too short: 58
+reads failed due to adapter dimer: 0
+reads with adapter trimmed: 940
+bases trimmed due to adapters: 53876
+
+Duplication rate: 25.4787%
+
+Insert size peak (evaluated by paired-end reads): 262
+
+JSON report: /home/umar/sheep_prolificacy_project/02_qc/SRR32413158.fastp.json
+HTML report: /home/umar/sheep_prolificacy_project/02_qc/SRR32413158.fastp.html
+
+fastp -i /home/umar/sheep_prolificacy_project/01_raw_data/DS5_PRJNA1226111/fastq/SRR32413158_1.fastq.gz -I /home/umar/sheep_prolificacy_project/01_raw_data/DS5_PRJNA1226111/fastq/SRR32413158_2.fastq.gz -o /home/umar/sheep_prolificacy_project/03_trimmed/SRR32413158_1.trimmed.fastq.gz -O /home/umar/sheep_prolificacy_project/03_trimmed/SRR32413158_2.trimmed.fastq.gz -j /home/umar/sheep_prolificacy_project/02_qc/SRR32413158.fastp.json -h /home/umar/sheep_prolificacy_project/02_qc/SRR32413158.fastp.html --thread 8 --detect_adapter_for_pe --qualified_quality_phred 20 --length_required 36 
+fastp v1.3.3, time used: 132 seconds
